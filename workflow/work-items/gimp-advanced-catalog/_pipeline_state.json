@@ -1,0 +1,17 @@
+{
+  "schema_version":1,
+  "profile_id":"coding-opencode",
+  "profile_path":"/home/ubuntu/dev/Ulanzi_Plugins/gimp/docs/AI_coding_profiles/Coding_OpenCode_Profile.md",
+  "work_item":"gimp-advanced-catalog",
+  "goal":{"summary":"기존 96개와 신규 23개를 하나의 119개 교체 ZIP으로 제공","source_references":["01_conception.md","02_plan.md"]},
+  "current":{"phase":"06","work_unit":"WU-01","responsibility":"사용자 실기기 정상 보고 수신; U3 세부 기록 미확인","actor":"lead-engineer"},
+  "references":{"conception":"01_conception.md","conception_approval":"사용자: 좋아 너의 의견대로 진행해 (18+5 동시 구현 제안)","plan":"02_plan_v2.md","plan_approval":"2026-12-02 사용자 ‘승인할게 진행해’ — 검토된 v2 및 테스트용 ZIP 전달 범위 승인 질문에 응답","plan_review":"02_plan_review_attempt-002.md READY_FOR_USER_DECISION","route_decision":"이전과 같은 정식 경로로 후속 진행 요청","beta_selection":"RUN — 검증된 새 ZIP 하나와 SHA-256만 /home/ubuntu/다운로드/에 전달. Windows 사용자 수동 교체·시험. 자동 설치·공개 배포·푸시 제외.","integration_report":"05_integration.md 및 05_validator_observation.md","beta_report":null,"feedback_basis":["product:workflow/work-items/gimp-retouch-navigation/06_user_feedback.md"],"handoff":[]},
+  "work_units":[{"id":"WU-01","outcome":"96개 보존 및 신규 23개를 포함한 단일 교체 ZIP","progress":"후보 v2 WU_TECHNICAL_PASS; 최종 관찰과 전달은 별도","references":["03_step_audit_WU-001.md","03_validation_contract.md","04_impl_audit_WU-001_attempt-002.md","04_implementation_WU-001_v2.md"]}],
+  "remaining_obligations":[{"owner":"user","remaining_work":"Windows 대상 식별과 수동 교체, 기존 배치·버튼, 경고 및 신규 23개의 실기기 관찰","source_reference":"06_delivery.md"},{"owner":"lead-engineer","remaining_work":"U3 자료 보존, Validator 관찰 및 Main 결정, 07 인계","source_reference":"02_plan_v2.md"}],
+  "open_issues":[{"summary":"새 키 해석, 컨텍스트별 패널·견본·플로팅 효과 및 등가 시험 환경은 실제 관찰로 구별해야 함","source_reference":"02_plan_v2.md"}],
+  "delegations":[],
+  "decision_history":[{"actor":"inspector","outcome":"Plan v1 REVISION_REQUIRED — U3 패널·편집 판별·교체/복구","source_reference":"02_plan_review.md"},{"actor":"inspector","outcome":"Plan v2 READY_FOR_USER_DECISION","source_reference":"02_plan_review_attempt-002.md"}],
+  "next_action":{"action":"U3 세부 자료가 확인되면 정확한 ZIP과 연결해 Validator 관찰 요청","reason":"사용자 정상 보고는 보존하되 명시되지 않은 세부 결과를 추정하지 않는다"},
+  "checkpoint":"06_user_feedback.md에 사용자 정상 보고 보존. 후속 기능은 제안만. 후보·기준·SDK·감사 근거 보존.",
+  "last_updated":"2026-12-02"
+}

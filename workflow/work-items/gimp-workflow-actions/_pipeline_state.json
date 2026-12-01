@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "profile_id": "coding-opencode",
+  "work_item": "gimp-workflow-actions",
+  "profile_path": "/home/ubuntu/dev/Ulanzi_Plugins/gimp/docs/AI_coding_profiles/Coding_OpenCode_Profile.md",
+  "goal": {"summary": "D200H 버튼용 편집 보조 액션 5개와 기존 33개를 한 ZIP으로 제공하고 기존 버튼 배치 보존", "source_references": ["01_conception.md", "product:docs/project/roadmap.md"]},
+  "current": {"phase": "06", "work_unit": "WU-01", "responsibility": "사용자 배치 보존·신규 동작·해시 일치 보고 수신; 남은 U3 관찰 분리", "actor": "lead-engineer"},
+  "references": {
+    "conception": "01_conception.md",
+    "conception_approval": "사용자가 기존 33개 및 추가 5개 통합 제안에 ‘좋아. 그리고 d200h는 다이얼이 없어. 작업진행해’로 응답",
+    "plan": "02_plan.md v1", "plan_approval": "2026-11-30 사용자 ‘승인핧게 진행해’: 독립 검토 Plan 및 테스트 ZIP 전달 범위에 대한 응답", "plan_review": "02_plan_review.md READY_FOR_USER_DECISION", "route_decision": "2026-11-30 사용자: 정식 경로에 ‘승인할게 진행해’", "beta_selection": "RUN: 새 이름 통합 ZIP 하나를 /home/ubuntu/다운로드/에 전달, 사용자가 Windows에서 이전 폴더 백업 후 수동 교체·실기기 확인. 공개 배포/푸시 제외.",
+    "integration_report": "05_integration.md 및 05_validator_observation.md", "beta_report": null,
+    "feedback_basis": ["product:workflow/work-items/gimp-basic-actions/06_user_feedback.md"], "handoff": []
+  },
+  "work_units": [{"id":"WU-01","outcome":"기존 33개를 보존하고 신규 5개를 추가한 교체 ZIP","progress":"후보 v2 WU_TECHNICAL_PASS; Phase 05/06은 별도","references":["03_step_audit_WU-001_attempt-002.md","03_validation_contract_WU-001_v2.md","04_impl_audit_WU-001_attempt-002.md","04_implementation_WU-001_v2.md"]}],
+  "remaining_obligations": [{"owner": "user", "remaining_work":"교체 후 기존 버튼 실행 및 신규 5개의 입력별 비교 결과 확인", "source_reference":"06_user_feedback.md"}, {"owner": "lead-engineer", "remaining_work": "Phase 06 사용자 자료 보존 및 Validator 관찰·결정, Phase 07 인계", "source_reference": "02_plan.md"}],
+  "open_issues": [{"summary": "Main 소유 GIMP 원문 참조 사본 host:.work/gimp-workflow-actions/lead-engineer/reference/; 근거를 보존하고 후속 검토와 매핑 확인이 끝난 후 정리", "source_reference": "01_conception.md"}],
+  "delegations": [],
+  "decision_history": [{"actor":"user","outcome":"후속 Work 정식 경로 선택","source_reference":"01_conception.md"}, {"actor":"inspector","outcome":"Plan v1 READY_FOR_USER_DECISION","source_reference":"02_plan_review.md"}, {"actor":"user","outcome":"Plan v1과 새 ZIP의 한정된 Beta RUN 전달 승인","source_reference":"02_plan.md v1 / 2026-11-30 사용자 응답"}, {"actor":"inspector","outcome":"설계 v1 STEP_DESIGN_NON_ACCEPTANCE — U3 오판 가능성","source_reference":"03_step_audit_WU-001.md"}],
+  "next_action": {"action": "교체 후 기존 버튼 실행과 신규 액션의 입력별 확인을 받으면 Validator 관찰 요청", "reason": "배치 보존·해시 일치·신규 동작 사용자 보고를 보존했으며 미기재 항목을 추정하지 않는다"},
+  "checkpoint": "06_user_feedback.md에 배치·신규 동작·해시 일치 보고 보존. 새 기능 요청은 추천 범위로만 응답. 후보·기준 ZIP과 SDK는 관찰 및 정리 전까지 유지.",
+  "last_updated": "2026-11-30"
+}

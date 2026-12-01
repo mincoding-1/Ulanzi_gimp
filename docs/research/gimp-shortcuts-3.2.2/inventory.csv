@@ -1,0 +1,1170 @@
+gimp_action,source_label,defaults_gtk,status,catalog_label,source
+brush-editor-edit-active,Edit Active Brush,,no-default,,brush-editor-actions.c
+brushes-copy-location,Copy Brush _Location,,no-default,,brushes-actions.c
+brushes-delete,_Delete Brush,,no-default,,brushes-actions.c
+brushes-duplicate,D_uplicate Brush,,no-default,,brushes-actions.c
+brushes-edit,_Edit Brush...,,no-default,,brushes-actions.c
+brushes-new,_New Brush,,no-default,,brushes-actions.c
+brushes-open-as-image,_Open Brush as Image,,no-default,,brushes-actions.c
+brushes-refresh,_Refresh Brushes,,no-default,,brushes-actions.c
+brushes-show-in-file-manager,Show in _File Manager,,no-default,,brushes-actions.c
+buffers-delete,_Delete Buffer,,no-default,,buffers-actions.c
+buffers-paste,_Paste Buffer,,no-default,,buffers-actions.c
+buffers-paste-as-new-image,Paste Buffer as _New Image,,no-default,,buffers-actions.c
+buffers-paste-as-new-layer,Paste Buffer as New _Layer,,no-default,,buffers-actions.c
+buffers-paste-as-new-layer-in-place,Paste Buffer as New Layer in Place,,no-default,,buffers-actions.c
+buffers-paste-in-place,Paste Buffer In Pl_ace,,no-default,,buffers-actions.c
+buffers-paste-into,Paste Buffer _Into The Selection,,no-default,,buffers-actions.c
+buffers-paste-into-in-place,Paste Buffer Into The Selection In Place,,no-default,,buffers-actions.c
+channels-color-tag-blue,Blue,,no-default,,channels-actions.c
+channels-color-tag-brown,Brown,,no-default,,channels-actions.c
+channels-color-tag-gray,Gray,,no-default,,channels-actions.c
+channels-color-tag-green,Green,,no-default,,channels-actions.c
+channels-color-tag-none,None,,no-default,,channels-actions.c
+channels-color-tag-orange,Orange,,no-default,,channels-actions.c
+channels-color-tag-red,Red,,no-default,,channels-actions.c
+channels-color-tag-violet,Violet,,no-default,,channels-actions.c
+channels-color-tag-yellow,Yellow,,no-default,,channels-actions.c
+channels-delete,_Delete Channels,,no-default,,channels-actions.c
+channels-duplicate,D_uplicate Channels,,no-default,,channels-actions.c
+channels-edit-attributes,_Edit Channel Attributes...,,no-default,,channels-actions.c
+channels-lock-content,L_ock Pixels of Channel,,no-default,,channels-actions.c
+channels-lock-position,L_ock Position of Channel,,no-default,,channels-actions.c
+channels-lower,_Lower Channels,,no-default,,channels-actions.c
+channels-lower-to-bottom,Lower Channels to _Bottom,,no-default,,channels-actions.c
+channels-new,_New Channel...,,no-default,,channels-actions.c
+channels-new-last-values,_New Channel,,no-default,,channels-actions.c
+channels-raise,_Raise Channels,,no-default,,channels-actions.c
+channels-raise-to-top,Raise Channels to _Top,,no-default,,channels-actions.c
+channels-select-bottom,Select _Bottom Channel,,no-default,,channels-actions.c
+channels-select-next,Select _Next Channels,,no-default,,channels-actions.c
+channels-select-previous,Select _Previous Channels,,no-default,,channels-actions.c
+channels-select-top,Select _Top Channel,,no-default,,channels-actions.c
+channels-selection-add,_Add Channels to Selection,,no-default,,channels-actions.c
+channels-selection-intersect,_Intersect Channels with Selection,,no-default,,channels-actions.c
+channels-selection-replace,Channels to Sele_ction,,no-default,,channels-actions.c
+channels-selection-subtract,_Subtract Channels from Selection,,no-default,,channels-actions.c
+channels-visible,Toggle Channel _Visibility,,no-default,,channels-actions.c
+colormap-add-color-from-bg,_Add Color from BG,,no-default,,colormap-actions.c
+colormap-add-color-from-fg,_Add Color from FG,,no-default,,colormap-actions.c
+colormap-delete-color,_Delete Color...,,no-default,,colormap-actions.c
+colormap-edit-color,_Edit Color...,,no-default,,colormap-actions.c
+colormap-selection-add,_Add to Selection,,no-default,,colormap-actions.c
+colormap-selection-intersect,_Intersect with Selection,,no-default,,colormap-actions.c
+colormap-selection-replace,_Select this Color,,no-default,,colormap-actions.c
+colormap-selection-subtract,_Subtract from Selection,,no-default,,colormap-actions.c
+context-background-blue-decrease,Background Blue: Decrease by 1%,,no-default,,context-actions.c
+context-background-blue-decrease-skip,Background Blue: Decrease by 10%,,no-default,,context-actions.c
+context-background-blue-increase,Background Blue: Increase by 1%,,no-default,,context-actions.c
+context-background-blue-increase-skip,Background Blue: Increase by 10%,,no-default,,context-actions.c
+context-background-blue-maximum,Background Blue: Set to Maximum,,no-default,,context-actions.c
+context-background-blue-minimum,Background Blue: Set to Minimum,,no-default,,context-actions.c
+context-background-blue-set,Background Blue: Set,,no-default,,context-actions.c
+context-background-green-decrease,Background Green: Decrease by 1%,,no-default,,context-actions.c
+context-background-green-decrease-skip,Background Green: Decrease by 10%,,no-default,,context-actions.c
+context-background-green-increase,Background Green: Increase by 1%,,no-default,,context-actions.c
+context-background-green-increase-skip,Background Green: Increase by 10%,,no-default,,context-actions.c
+context-background-green-maximum,Background Green: Set to Maximum,,no-default,,context-actions.c
+context-background-green-minimum,Background Green: Set to Minimum,,no-default,,context-actions.c
+context-background-green-set,Background Green: Set,,no-default,,context-actions.c
+context-background-hue-decrease,Background Hue: Decrease by 1%,,no-default,,context-actions.c
+context-background-hue-decrease-skip,Background Hue: Decrease by 10%,,no-default,,context-actions.c
+context-background-hue-increase,Background Hue: Increase by 1%,,no-default,,context-actions.c
+context-background-hue-increase-skip,Background Hue: Increase by 10%,,no-default,,context-actions.c
+context-background-hue-maximum,Background Hue: Set to Maximum,,no-default,,context-actions.c
+context-background-hue-minimum,Background Hue: Set to Minimum,,no-default,,context-actions.c
+context-background-hue-set,Background Hue: Set,,no-default,,context-actions.c
+context-background-red-decrease,Background Red: Decrease by 1%,,no-default,,context-actions.c
+context-background-red-decrease-skip,Background Red: Decrease by 10%,,no-default,,context-actions.c
+context-background-red-increase,Background Red: Increase by 1%,,no-default,,context-actions.c
+context-background-red-increase-skip,Background Red: Increase by 10%,,no-default,,context-actions.c
+context-background-red-maximum,Background Red: Set to Maximum,,no-default,,context-actions.c
+context-background-red-minimum,Background Red: Set to Minimum,,no-default,,context-actions.c
+context-background-red-set,Background Red: Set,,no-default,,context-actions.c
+context-background-saturation-decrease,Background Saturation: Decrease by 1%,,no-default,,context-actions.c
+context-background-saturation-decrease-skip,Background Saturation: Decrease by 10%,,no-default,,context-actions.c
+context-background-saturation-increase,Background Saturation: Increase by 1%,,no-default,,context-actions.c
+context-background-saturation-increase-skip,Background Saturation: Increase by 10%,,no-default,,context-actions.c
+context-background-saturation-maximum,Background Saturation: Set to Maximum,,no-default,,context-actions.c
+context-background-saturation-minimum,Background Saturation: Set to Minimum,,no-default,,context-actions.c
+context-background-saturation-set,Background Saturation: Set,,no-default,,context-actions.c
+context-background-value-decrease,Background Value: Decrease by 1%,,no-default,,context-actions.c
+context-background-value-decrease-skip,Background Value: Decrease by 10%,,no-default,,context-actions.c
+context-background-value-increase,Background Value: Increase by 1%,,no-default,,context-actions.c
+context-background-value-increase-skip,Background Value: Increase by 10%,,no-default,,context-actions.c
+context-background-value-maximum,Background Value: Set to Maximum,,no-default,,context-actions.c
+context-background-value-minimum,Background Value: Set to Minimum,,no-default,,context-actions.c
+context-background-value-set,Background Value: Set,,no-default,,context-actions.c
+context-brush-angle-decrease,Brush Angle (Editor): Rotate Right by 1°,,no-default,,context-actions.c
+context-brush-angle-decrease-skip,Brush Angle (Editor): Rotate Right by 15°,,no-default,,context-actions.c
+context-brush-angle-increase,Brush Angle (Editor): Rotate Left by 1°,,no-default,,context-actions.c
+context-brush-angle-increase-skip,Brush Angle (Editor): Rotate Left by 15°,,no-default,,context-actions.c
+context-brush-angle-maximum,Brush Angle (Editor): Make Vertical,,no-default,,context-actions.c
+context-brush-angle-minimum,Brush Angle (Editor): Make Horizontal,,no-default,,context-actions.c
+context-brush-angle-set,Brush Angle (Editor): Set,,no-default,,context-actions.c
+context-brush-aspect-decrease,Brush Aspect Ratio (Editor): Decrease by 0.1,,no-default,,context-actions.c
+context-brush-aspect-decrease-skip,Brush Aspect Ratio (Editor): Decrease by 1,,no-default,,context-actions.c
+context-brush-aspect-increase,Brush Aspect Ratio (Editor): Increase by 0.1,,no-default,,context-actions.c
+context-brush-aspect-increase-skip,Brush Aspect Ratio (Editor): Increase by 1,,no-default,,context-actions.c
+context-brush-aspect-maximum,Brush Aspect Ratio (Editor): Set to Maximum,,no-default,,context-actions.c
+context-brush-aspect-minimum,Brush Aspect Ratio (Editor): Set to Minimum,,no-default,,context-actions.c
+context-brush-aspect-set,Brush Aspect Ratio (Editor): Set,,no-default,,context-actions.c
+context-brush-hardness-decrease,Brush Hardness (Editor): Decrease by 0.01,,no-default,,context-actions.c
+context-brush-hardness-decrease-skip,Brush Hardness (Editor): Decrease by 0.1,,no-default,,context-actions.c
+context-brush-hardness-increase,Brush Hardness (Editor): Increase by 0.01,,no-default,,context-actions.c
+context-brush-hardness-increase-skip,Brush Hardness (Editor): Increase by 0.1,,no-default,,context-actions.c
+context-brush-hardness-maximum,Brush Hardness (Editor): Set to Maximum,,no-default,,context-actions.c
+context-brush-hardness-minimum,Brush Hardness (Editor): Set to Minimum,,no-default,,context-actions.c
+context-brush-hardness-set,Brush Hardness (Editor): Set,,no-default,,context-actions.c
+context-brush-radius-decrease,Brush Radius (Editor): Decrease by 1,,no-default,,context-actions.c
+context-brush-radius-decrease-less,Brush Radius (Editor): Decrease by 0.1,,no-default,,context-actions.c
+context-brush-radius-decrease-percent,Brush Radius (Editor): Decrease Relative,,no-default,,context-actions.c
+context-brush-radius-decrease-skip,Brush Radius (Editor): Decrease by 10,,no-default,,context-actions.c
+context-brush-radius-increase,Brush Radius (Editor): Increase by 1,,no-default,,context-actions.c
+context-brush-radius-increase-less,Brush Radius (Editor): Increase by 0.1,,no-default,,context-actions.c
+context-brush-radius-increase-percent,Brush Radius (Editor): Increase Relative,,no-default,,context-actions.c
+context-brush-radius-increase-skip,Brush Radius (Editor): Increase by 10,,no-default,,context-actions.c
+context-brush-radius-maximum,Brush Radius (Editor): Set to Maximum,,no-default,,context-actions.c
+context-brush-radius-minimum,Brush Radius (Editor): Set to Minimum,,no-default,,context-actions.c
+context-brush-radius-set,Brush Radius (Editor): Set,,no-default,,context-actions.c
+context-brush-select-first,Brush Selection: Switch to First,,no-default,,context-actions.c
+context-brush-select-last,Brush Selection: Switch to Last,,no-default,,context-actions.c
+context-brush-select-next,Brush Selection: Switch to Next,,no-default,,context-actions.c
+context-brush-select-previous,Brush Selection: Switch to Previous,,no-default,,context-actions.c
+context-brush-select-set,Brush Selection: Select by Index,,no-default,,context-actions.c
+context-brush-shape-circle,Brush Shape (Editor): Use Circular,,no-default,,context-actions.c
+context-brush-shape-diamond,Brush Shape (Editor): Use Diamond,,no-default,,context-actions.c
+context-brush-shape-square,Brush Shape (Editor): Use Square,,no-default,,context-actions.c
+context-brush-spacing-decrease,Brush Spacing (Editor): Decrease by 1,,no-default,,context-actions.c
+context-brush-spacing-decrease-skip,Brush Spacing (Editor): Decrease by 10,,no-default,,context-actions.c
+context-brush-spacing-increase,Brush Spacing (Editor): Increase by 1,,no-default,,context-actions.c
+context-brush-spacing-increase-skip,Brush Spacing (Editor): Increase by 10,,no-default,,context-actions.c
+context-brush-spacing-maximum,Brush Spacing (Editor): Set to Maximum,,no-default,,context-actions.c
+context-brush-spacing-minimum,Brush Spacing (Editor): Set to Minimum,,no-default,,context-actions.c
+context-brush-spacing-set,Brush Spacing (Editor): Set,,no-default,,context-actions.c
+context-brush-spikes-decrease,Brush Spikes (Editor): Decrease by 1,,no-default,,context-actions.c
+context-brush-spikes-decrease-skip,Brush Spikes (Editor): Decrease by 4,,no-default,,context-actions.c
+context-brush-spikes-increase,Brush Spikes (Editor): Increase by 1,,no-default,,context-actions.c
+context-brush-spikes-increase-skip,Brush Spikes (Editor): Increase by 4,,no-default,,context-actions.c
+context-brush-spikes-maximum,Brush Spikes (Editor): Set to Maximum,,no-default,,context-actions.c
+context-brush-spikes-minimum,Brush Spikes (Editor): Set to Minimum,,no-default,,context-actions.c
+context-brush-spikes-set,Brush Spikes (Editor): Set,,no-default,,context-actions.c
+context-colormap-background-first,Background: Use First Color From Colormap,,no-default,,context-actions.c
+context-colormap-background-last,Background: Use Last Color From Colormap,,no-default,,context-actions.c
+context-colormap-background-next,Background: Use Next Color From Colormap,,no-default,,context-actions.c
+context-colormap-background-next-skip,Background: Skip Forward Color From Colormap,,no-default,,context-actions.c
+context-colormap-background-previous,Background: Use Previous Color From Colormap,,no-default,,context-actions.c
+context-colormap-background-previous-skip,Background: Skip Back Color From Colormap,,no-default,,context-actions.c
+context-colormap-background-set,Background: Set Color From Colormap,,no-default,,context-actions.c
+context-colormap-foreground-first,Foreground: Use First Color From Colormap,,no-default,,context-actions.c
+context-colormap-foreground-last,Foreground: Use Last Color From Colormap,,no-default,,context-actions.c
+context-colormap-foreground-next,Foreground: Use Next Color From Colormap,,no-default,,context-actions.c
+context-colormap-foreground-next-skip,Foreground: Skip Forward Color From Colormap,,no-default,,context-actions.c
+context-colormap-foreground-previous,Foreground: Use Previous Color From Colormap,,no-default,,context-actions.c
+context-colormap-foreground-previous-skip,Foreground: Skip Back Color From Colormap,,no-default,,context-actions.c
+context-colormap-foreground-set,Foreground: Set Color From Colormap,,no-default,,context-actions.c
+context-colors-default,_Default Colors,D,registered,기본 흑백으로 재설정,context-actions.c
+context-colors-swap,S_wap Colors,X,registered,전경색·배경색 교환,context-actions.c
+context-dynamics-toggle,_Enable/Disable Dynamics,,no-default,,context-actions.c
+context-font-select-first,Font Selection: Switch to First,,no-default,,context-actions.c
+context-font-select-last,Font Selection: Switch to Last,,no-default,,context-actions.c
+context-font-select-next,Font Selection: Switch to Next,,no-default,,context-actions.c
+context-font-select-previous,Font Selection: Switch to Previous,,no-default,,context-actions.c
+context-font-select-set,Font Selection: Select by Index,,no-default,,context-actions.c
+context-foreground-blue-decrease,Foreground Blue: Decrease by 1%,,no-default,,context-actions.c
+context-foreground-blue-decrease-skip,Foreground Blue: Decrease by 10%,,no-default,,context-actions.c
+context-foreground-blue-increase,Foreground Blue: Increase by 1%,,no-default,,context-actions.c
+context-foreground-blue-increase-skip,Foreground Blue: Increase by 10%,,no-default,,context-actions.c
+context-foreground-blue-maximum,Foreground Blue: Set to Maximum,,no-default,,context-actions.c
+context-foreground-blue-minimum,Foreground Blue: Set to Minimum,,no-default,,context-actions.c
+context-foreground-blue-set,Foreground Blue: Set,,no-default,,context-actions.c
+context-foreground-green-decrease,Foreground Green: Decrease by 1%,,no-default,,context-actions.c
+context-foreground-green-decrease-skip,Foreground Green: Decrease by 10%,,no-default,,context-actions.c
+context-foreground-green-increase,Foreground Green: Increase by 1%,,no-default,,context-actions.c
+context-foreground-green-increase-skip,Foreground Green: Increase by 10%,,no-default,,context-actions.c
+context-foreground-green-maximum,Foreground Green: Set to Maximum,,no-default,,context-actions.c
+context-foreground-green-minimum,Foreground Green: Set to Minimum,,no-default,,context-actions.c
+context-foreground-green-set,Foreground Green: Set,,no-default,,context-actions.c
+context-foreground-hue-decrease,Foreground Hue: Decrease by 1%,,no-default,,context-actions.c
+context-foreground-hue-decrease-skip,Foreground Hue: Decrease by 10%,,no-default,,context-actions.c
+context-foreground-hue-increase,Foreground Hue: Increase by 1%,,no-default,,context-actions.c
+context-foreground-hue-increase-skip,Foreground Hue: Increase by 10%,,no-default,,context-actions.c
+context-foreground-hue-maximum,Foreground Hue: Set to Maximum,,no-default,,context-actions.c
+context-foreground-hue-minimum,Foreground Hue: Set to Minimum,,no-default,,context-actions.c
+context-foreground-hue-set,Foreground Hue: Set,,no-default,,context-actions.c
+context-foreground-red-decrease,Foreground Red: Decrease by 1%,,no-default,,context-actions.c
+context-foreground-red-decrease-skip,Foreground Red: Decrease by 10%,,no-default,,context-actions.c
+context-foreground-red-increase,Foreground Red: Increase by 1%,,no-default,,context-actions.c
+context-foreground-red-increase-skip,Foreground Red: Increase by 10%,,no-default,,context-actions.c
+context-foreground-red-maximum,Foreground Red: Set to Maximum,,no-default,,context-actions.c
+context-foreground-red-minimum,Foreground Red: Set to Minimum,,no-default,,context-actions.c
+context-foreground-red-set,Foreground Red: Set,,no-default,,context-actions.c
+context-foreground-saturation-decrease,Foreground Saturation: Decrease by 1%,,no-default,,context-actions.c
+context-foreground-saturation-decrease-skip,Foreground Saturation: Decrease by 10%,,no-default,,context-actions.c
+context-foreground-saturation-increase,Foreground Saturation: Increase by 1%,,no-default,,context-actions.c
+context-foreground-saturation-increase-skip,Foreground Saturation: Increase by 10%,,no-default,,context-actions.c
+context-foreground-saturation-maximum,Foreground Saturation: Set to Maximum,,no-default,,context-actions.c
+context-foreground-saturation-minimum,Foreground Saturation: Set to Minimum,,no-default,,context-actions.c
+context-foreground-saturation-set,Foreground Saturation: Set,,no-default,,context-actions.c
+context-foreground-value-decrease,Foreground Value: Decrease by 1%,,no-default,,context-actions.c
+context-foreground-value-decrease-skip,Foreground Value: Decrease by 10%,,no-default,,context-actions.c
+context-foreground-value-increase,Foreground Value: Increase by 1%,,no-default,,context-actions.c
+context-foreground-value-increase-skip,Foreground Value: Increase by 10%,,no-default,,context-actions.c
+context-foreground-value-maximum,Foreground Value: Set to Maximum,,no-default,,context-actions.c
+context-foreground-value-minimum,Foreground Value: Set to Minimum,,no-default,,context-actions.c
+context-foreground-value-set,Foreground Value: Set,,no-default,,context-actions.c
+context-gradient-select-first,Gradient Selection: Switch to First,,no-default,,context-actions.c
+context-gradient-select-last,Gradient Selection: Switch to Last,,no-default,,context-actions.c
+context-gradient-select-next,Gradient Selection: Switch to Next,,no-default,,context-actions.c
+context-gradient-select-previous,Gradient Selection: Switch to Previous,,no-default,,context-actions.c
+context-gradient-select-set,Gradient Selection: Select by Index,,no-default,,context-actions.c
+context-opacity-decrease,Tool Opacity: Make 1% More Transparent,,no-default,,context-actions.c
+context-opacity-decrease-skip,Tool Opacity: Make 10% More Transparent,,no-default,,context-actions.c
+context-opacity-increase,Tool Opacity: Make 1% More Opaque,,no-default,,context-actions.c
+context-opacity-increase-skip,Tool Opacity: Make 10% More Opaque,,no-default,,context-actions.c
+context-opacity-opaque,Tool Opacity: Make Completely Opaque,,no-default,,context-actions.c
+context-opacity-set,Tool Opacity: Set Transparency,,no-default,,context-actions.c
+context-opacity-transparent,Tool Opacity: Make Completely Transparent,,no-default,,context-actions.c
+context-paint-mode-first,Tool Paint Mode: Select First,,no-default,,context-actions.c
+context-paint-mode-last,Tool Paint Mode: Select Last,,no-default,,context-actions.c
+context-paint-mode-next,Tool Paint Mode: Select Next,,no-default,,context-actions.c
+context-paint-mode-previous,Tool Paint Mode: Select Previous,,no-default,,context-actions.c
+context-palette-background-first,Background: Use First Palette Color,,no-default,,context-actions.c
+context-palette-background-last,Background: Use Last Palette Color,,no-default,,context-actions.c
+context-palette-background-next,Background: Use Next Palette Color,,no-default,,context-actions.c
+context-palette-background-next-skip,Background: Skip Forward Palette Color,,no-default,,context-actions.c
+context-palette-background-previous,Background: Use Previous Palette Color,,no-default,,context-actions.c
+context-palette-background-previous-skip,Background: Skip Back Palette Color,,no-default,,context-actions.c
+context-palette-background-set,Background: Set Color From Palette,,no-default,,context-actions.c
+context-palette-foreground-first,Foreground: Use First Palette Color,,no-default,,context-actions.c
+context-palette-foreground-last,Foreground: Use Last Palette Color,,no-default,,context-actions.c
+context-palette-foreground-next,Foreground: Use Next Palette Color,,no-default,,context-actions.c
+context-palette-foreground-next-skip,Foreground: Skip Forward Palette Color,,no-default,,context-actions.c
+context-palette-foreground-previous,Foreground: Use Previous Palette Color,,no-default,,context-actions.c
+context-palette-foreground-previous-skip,Foreground: Skip Back Palette Color,,no-default,,context-actions.c
+context-palette-foreground-set,Foreground: Set Color From Palette,,no-default,,context-actions.c
+context-palette-select-first,Palette Selection: Switch to First,,no-default,,context-actions.c
+context-palette-select-last,Palette Selection: Switch to Last,,no-default,,context-actions.c
+context-palette-select-next,Palette Selection: Switch to Next,,no-default,,context-actions.c
+context-palette-select-previous,Palette Selection: Switch to Previous,,no-default,,context-actions.c
+context-palette-select-set,Palette Selection: Select by Index,,no-default,,context-actions.c
+context-pattern-select-first,Pattern Selection: Switch to First,,no-default,,context-actions.c
+context-pattern-select-last,Pattern Selection: Switch to Last,,no-default,,context-actions.c
+context-pattern-select-next,Pattern Selection: Switch to Next,,no-default,,context-actions.c
+context-pattern-select-previous,Pattern Selection: Switch to Previous,,no-default,,context-actions.c
+context-pattern-select-set,Pattern Selection: Select by Index,,no-default,,context-actions.c
+context-swatch-background-first,Background: Use First Color From Swatch,,no-default,,context-actions.c
+context-swatch-background-last,Background: Use Last Color From Swatch,,no-default,,context-actions.c
+context-swatch-background-next,Background: Use Next Color From Swatch,,no-default,,context-actions.c
+context-swatch-background-next-skip,Background: Skip Color Forward From Swatch,,no-default,,context-actions.c
+context-swatch-background-previous,Background: Use Previous Color From Swatch,,no-default,,context-actions.c
+context-swatch-background-previous-skip,Background: Skip Color Back From Swatch,,no-default,,context-actions.c
+context-swatch-background-set,Background: Set Color From Swatch,,no-default,,context-actions.c
+context-swatch-foreground-first,Foreground: Use First Color From Swatch,,no-default,,context-actions.c
+context-swatch-foreground-last,Foreground: Use Last Color From Swatch,,no-default,,context-actions.c
+context-swatch-foreground-next,Foreground: Use Next Color From Swatch,0,default-key,,context-actions.c
+context-swatch-foreground-next-skip,Foreground: Skip Forward Color From Swatch,,no-default,,context-actions.c
+context-swatch-foreground-previous,Foreground: Use Previous Color From Swatch,9,default-key,,context-actions.c
+context-swatch-foreground-previous-skip,Foreground: Skip Back Color From Swatch,,no-default,,context-actions.c
+context-swatch-foreground-set,Foreground: Set Color From Swatch,,no-default,,context-actions.c
+context-tool-select-first,Tool Selection: Switch to First,,no-default,,context-actions.c
+context-tool-select-last,Tool Selection: Switch to Last,,no-default,,context-actions.c
+context-tool-select-next,Tool Selection: Switch to Next,,no-default,,context-actions.c
+context-tool-select-previous,Tool Selection: Switch to Previous,,no-default,,context-actions.c
+context-tool-select-set,Tool Selection: Choose by Index,,no-default,,context-actions.c
+cursor-info-sample-merged,_Sample Merged,,no-default,,cursor-info-actions.c
+dashboard-groups,_Groups,,no-default,,dashboard-actions.c
+dashboard-history-duration,_History Duration,,no-default,,dashboard-actions.c
+dashboard-history-duration-120-sec,120 Seconds,,no-default,,dashboard-actions.c
+dashboard-history-duration-15-sec,15 Seconds,,no-default,,dashboard-actions.c
+dashboard-history-duration-240-sec,240 Seconds,,no-default,,dashboard-actions.c
+dashboard-history-duration-30-sec,30 Seconds,,no-default,,dashboard-actions.c
+dashboard-history-duration-60-sec,60 Seconds,,no-default,,dashboard-actions.c
+dashboard-log-add-empty-marker,Add _Empty Marker,,no-default,,dashboard-actions.c
+dashboard-log-add-marker,_Add Marker...,,no-default,,dashboard-actions.c
+dashboard-log-record,_Start/Stop Recording...,,no-default,,dashboard-actions.c
+dashboard-low-swap-space-warning,_Low Swap Space Warning,,no-default,,dashboard-actions.c
+dashboard-reset,_Reset,,no-default,,dashboard-actions.c
+dashboard-update-interval,_Update Interval,,no-default,,dashboard-actions.c
+dashboard-update-interval-0-25-sec,0.25 Seconds,,no-default,,dashboard-actions.c
+dashboard-update-interval-0-5-sec,0.5 Seconds,,no-default,,dashboard-actions.c
+dashboard-update-interval-1-sec,1 Second,,no-default,,dashboard-actions.c
+dashboard-update-interval-2-sec,2 Seconds,,no-default,,dashboard-actions.c
+dashboard-update-interval-4-sec,4 Seconds,,no-default,,dashboard-actions.c
+debug-benchmark-projection,Benchmark _Projection,,no-default,,debug-actions.c
+debug-dump-attached-data,Dump _Attached Data,,no-default,,debug-actions.c
+debug-dump-keyboard-shortcuts,Dump _Keyboard Shortcuts,,no-default,,debug-actions.c
+debug-gtk-inspector,Start _GtkInspector,,no-default,,debug-actions.c
+debug-mem-profile,_Memory Profile,,no-default,,debug-actions.c
+debug-show-image-graph,Show Image _Graph,,no-default,,debug-actions.c
+dialogs-about,_About,,no-default,,dialogs-actions.c
+dialogs-action-search,_Search and Run a Command,slash | KP_Divide,default-key,,dialogs-actions.c
+dialogs-brush-editor,Brush Editor,,no-default,,dialogs-actions.c
+dialogs-brushes,_Brushes Dialog,<primary><shift>B,default-key,,dialogs-actions.c
+dialogs-buffers,B_uffers Dialog,,no-default,,dialogs-actions.c
+dialogs-channels,_Channels Dialog,,no-default,,dialogs-actions.c
+dialogs-colors,Colo_rs Dialog,,no-default,,dialogs-actions.c
+dialogs-cursor,_Pointer Dialog,,no-default,,dialogs-actions.c
+dialogs-dashboard,_Dashboard,,no-default,,dialogs-actions.c
+dialogs-device-status,_Device Status Dialog,,no-default,,dialogs-actions.c
+dialogs-document-history,Document Histor_y Dialog,,no-default,,dialogs-actions.c
+dialogs-dynamics,Paint D_ynamics Dialog,,no-default,,dialogs-actions.c
+dialogs-dynamics-editor,Paint Dynamics Editor,,no-default,,dialogs-actions.c
+dialogs-error-console,Error Co_nsole,,no-default,,dialogs-actions.c
+dialogs-fonts,_Fonts Dialog,,no-default,,dialogs-actions.c
+dialogs-gradient-editor,Gradient Editor,,no-default,,dialogs-actions.c
+dialogs-gradients,_Gradients Dialog,<primary>G,default-key,,dialogs-actions.c
+dialogs-histogram,Histogra_m Dialog,,no-default,,dialogs-actions.c
+dialogs-images,_Images Dialog,,no-default,,dialogs-actions.c
+dialogs-indexed-palette,Color_map Dialog,,no-default,,dialogs-actions.c
+dialogs-input-devices,_Input Devices Editor,,no-default,,dialogs-actions.c
+dialogs-keyboard-shortcuts,_Keyboard Shortcuts Editor,,no-default,,dialogs-actions.c
+dialogs-layers,_Layers Dialog,<primary>L,default-key,,dialogs-actions.c
+dialogs-module-dialog,_Modules Dialog,,no-default,,dialogs-actions.c
+dialogs-mypaint-brushes,_MyPaint Brushes Dialog,,no-default,,dialogs-actions.c
+dialogs-navigation,Na_vigation Dialog,,no-default,,dialogs-actions.c
+dialogs-palette-editor,Palette _Editor,,no-default,,dialogs-actions.c
+dialogs-palettes,Pal_ettes Dialog,,no-default,,dialogs-actions.c
+dialogs-paths,_Paths Dialog,,no-default,,dialogs-actions.c
+dialogs-patterns,P_atterns Dialog,<primary><shift>P,default-key,,dialogs-actions.c
+dialogs-preferences,_Preferences,,no-default,,dialogs-actions.c
+dialogs-sample-points,_Sample Points Dialog,,no-default,,dialogs-actions.c
+dialogs-selection-editor,_Selection Editor,,no-default,,dialogs-actions.c
+dialogs-symmetry,_Symmetry Painting Dialog,,no-default,,dialogs-actions.c
+dialogs-templates,_Templates Dialog,,no-default,,dialogs-actions.c
+dialogs-tips,_Tip of the Day,,no-default,,dialogs-actions.c
+dialogs-tool-options,Tool _Options Dialog,,no-default,,dialogs-actions.c
+dialogs-tool-presets,Tool Pre_sets Dialog,,no-default,,dialogs-actions.c
+dialogs-toolbox,Tool_box,<primary>B,default-key,,dialogs-actions.c
+dialogs-undo-history,Undo _History Dialog,,no-default,,dialogs-actions.c
+dialogs-welcome,Welcome Dialog,,no-default,,dialogs-actions.c
+dock-auto-follow-active,Auto _Follow Active Image,,no-default,,dock-actions.c
+dock-close,Close Dock,,no-default,,dock-actions.c
+dock-open-display,_Open Display...,,no-default,,dock-actions.c
+dock-show-image-menu,_Show Image Selection,,no-default,,dock-actions.c
+dockable-close-tab,_Close Tab,,no-default,,dockable-actions.c
+dockable-detach-tab,_Detach Tab,,no-default,,dockable-actions.c
+dockable-lock-tab,Loc_k Tab to Dock,,no-default,,dockable-actions.c
+dockable-show-button-bar,Show _Button Bar,,no-default,,dockable-actions.c
+dockable-view-type-grid,View as _Grid,,no-default,,dockable-actions.c
+dockable-view-type-list,View as _List,,no-default,,dockable-actions.c
+documents-clear,_Clear History,,no-default,,documents-actions.c
+documents-copy-location,Copy Image _Location,,no-default,,documents-actions.c
+documents-file-open-dialog,File Open _Dialog,,no-default,,documents-actions.c
+documents-open,_Open Images,,no-default,,documents-actions.c
+documents-raise-or-open,_Raise or Open Image,,no-default,,documents-actions.c
+documents-recreate-preview,Recreate _Preview,,no-default,,documents-actions.c
+documents-reload-previews,Reload _all Previews,,no-default,,documents-actions.c
+documents-remove,Remove _Entries,,no-default,,documents-actions.c
+documents-remove-dangling,Remove Dangling E_ntries,,no-default,,documents-actions.c
+documents-show-in-file-manager,Show in _File Manager,,no-default,,documents-actions.c
+drawable-equalize,_Equalize,,no-default,,drawable-actions.c
+drawable-flip-horizontal,Flip _Horizontally,,no-default,,drawable-actions.c
+drawable-flip-vertical,Flip _Vertically,,no-default,,drawable-actions.c
+drawable-levels-stretch,_White Balance,,no-default,,drawable-actions.c
+drawable-lock-content,L_ock Pixels of Drawables,,no-default,,drawable-actions.c
+drawable-lock-position,L_ock Position of Drawables,,no-default,,drawable-actions.c
+drawable-rotate-180,Rotate _180°,,no-default,,drawable-actions.c
+drawable-rotate-270,Rotate 90° counter-clock_wise,,no-default,,drawable-actions.c
+drawable-rotate-90,Rotate 90° _clockwise,,no-default,,drawable-actions.c
+drawable-visible,Toggle Drawables _Visibility,,no-default,,drawable-actions.c
+dynamics-copy-location,Copy Dynamics _Location,,no-default,,dynamics-actions.c
+dynamics-delete,_Delete Dynamics,,no-default,,dynamics-actions.c
+dynamics-duplicate,D_uplicate Dynamics,,no-default,,dynamics-actions.c
+dynamics-edit,_Edit Dynamics...,,no-default,,dynamics-actions.c
+dynamics-editor-edit-active,Edit Active Dynamics,,no-default,,dynamics-editor-actions.c
+dynamics-new,_New Dynamics,,no-default,,dynamics-actions.c
+dynamics-refresh,_Refresh Dynamics,,no-default,,dynamics-actions.c
+dynamics-show-in-file-manager,Show in _File Manager,,no-default,,dynamics-actions.c
+edit-clear,Cl_ear,Delete,default-key,,edit-actions.c
+edit-copy,_Copy,<primary>C | Copy,registered,복사,edit-actions.c
+edit-copy-visible,Copy _Visible,<primary><shift>C | <shift>Copy,default-key,,edit-actions.c
+edit-cut,Cu_t,<primary>X | Cut,registered,잘라내기,edit-actions.c
+edit-fill-bg,Fill with B_G Color,<primary>period,default-key,,edit-actions.c
+edit-fill-fg,Fill with _FG Color,<primary>comma,default-key,,edit-actions.c
+edit-fill-pattern,Fill _with Pattern,<primary>semicolon,default-key,,edit-actions.c
+edit-named-copy,_Copy Named...,,no-default,,edit-actions.c
+edit-named-copy-visible,Copy _Visible Named...,,no-default,,edit-actions.c
+edit-named-cut,Cu_t Named...,,no-default,,edit-actions.c
+edit-named-paste,_Paste Named...,,no-default,,edit-actions.c
+edit-paste,_Paste,<primary>V | Paste,registered,붙여넣기,edit-actions.c
+edit-paste-as-new-image,Paste as _New Image,<primary><shift>V | <shift>Paste,default-key,,edit-actions.c
+edit-paste-float,Paste as _Floating Data,,no-default,,edit-actions.c
+edit-paste-float-in-place,Paste as Floa_ting Data In Place,,no-default,,edit-actions.c
+edit-paste-in-place,Paste In P_lace,<primary><alt>V | <alt>Paste,default-key,,edit-actions.c
+edit-paste-into,Paste as Floating Data _Into Selection,,no-default,,edit-actions.c
+edit-paste-into-in-place,Paste as Floating Data Int_o Selection In Place,,no-default,,edit-actions.c
+edit-paste-merged,_Paste as Single Layer,,no-default,,edit-actions.c
+edit-paste-merged-in-place,Paste as Single Layer In P_lace,,no-default,,edit-actions.c
+edit-redo,_Redo,<primary>Y,registered,다시 실행,edit-actions.c
+edit-strong-redo,Strong Redo,<primary><shift>Y,default-key,,edit-actions.c
+edit-strong-undo,Strong Undo,<primary><shift>Z,default-key,,edit-actions.c
+edit-undo,_Undo,<primary>Z,registered,실행 취소,edit-actions.c
+edit-undo-clear,_Clear Undo History,,no-default,,edit-actions.c
+error-console-clear,_Clear,,no-default,,error-console-actions.c
+error-console-highlight,_Highlight,,no-default,,error-console-actions.c
+error-console-highlight-error,_Errors,,no-default,,error-console-actions.c
+error-console-highlight-info,_Messages,,no-default,,error-console-actions.c
+error-console-highlight-warning,_Warnings,,no-default,,error-console-actions.c
+error-console-save-all,_Save Error Log to File...,,no-default,,error-console-actions.c
+error-console-save-selection,Save S_election to File...,,no-default,,error-console-actions.c
+error-console-select-all,Select _All,,no-default,,error-console-actions.c
+file-close-all,C_lose All,<primary><shift>W,default-key,,file-actions.c
+file-copy-location,Copy _Image Location,,no-default,,file-actions.c
+file-create-template,Create _Template...,,no-default,,file-actions.c
+file-export,E_xport...,<primary>E,registered,내보내기,file-actions.c
+file-export-as,E_xport As...,<primary><shift>E,registered,다른 이름으로 내보내기,file-actions.c
+file-open,_Open...,<primary>O,registered,열기,file-actions.c
+file-open-as-layers,Op_en as Layers...,<primary><alt>O,default-key,,file-actions.c
+file-open-as-link-layers,Op_en as Link Layer...,<primary><alt><shift>O,default-key,,file-actions.c
+file-open-location,Open _Location...,,no-default,,file-actions.c
+file-overwrite,Over_write,,no-default,,file-actions.c
+file-quit,_Quit,<primary>Q,default-key,,file-actions.c
+file-revert,Re_vert,,no-default,,file-actions.c
+file-save,_Save,<primary>S,registered,저장,file-actions.c
+file-save-a-copy,Save a Cop_y...,,no-default,,file-actions.c
+file-save-and-close,Save and Close...,,no-default,,file-actions.c
+file-save-as,Save _As...,<primary><shift>S,registered,다른 이름으로 저장,file-actions.c
+file-show-in-file-manager,Show in _File Manager,<primary><alt>F,default-key,,file-actions.c
+filters-alien-map,_Alien Map...,,no-default,,filters-actions.c
+filters-antialias,_Antialias,,no-default,,filters-actions.c
+filters-apply-canvas,_Apply Canvas...,,no-default,,filters-actions.c
+filters-apply-lens,Apply _Lens...,,no-default,,filters-actions.c
+filters-bayer-matrix,_Bayer Matrix...,,no-default,,filters-actions.c
+filters-bloom,_Bloom...,,no-default,,filters-actions.c
+filters-brightness-contrast,B_rightness-Contrast...,,no-default,,filters-actions.c
+filters-bump-map,_Bump Map...,,no-default,,filters-actions.c
+filters-c2g,_Color to Gray...,,no-default,,filters-actions.c
+filters-cartoon,Ca_rtoon...,,no-default,,filters-actions.c
+filters-channel-mixer,_Channel Mixer...,,no-default,,filters-actions.c
+filters-checkerboard,_Checkerboard...,,no-default,,filters-actions.c
+filters-color-balance,Color _Balance...,,no-default,,filters-actions.c
+filters-color-enhance,_Color Enhance,,no-default,,filters-actions.c
+filters-color-exchange,_Color Exchange...,,no-default,,filters-actions.c
+filters-color-rotate,_Rotate Colors...,,no-default,,filters-actions.c
+filters-color-temperature,Color T_emperature...,,no-default,,filters-actions.c
+filters-color-to-alpha,Color to _Alpha...,,no-default,,filters-actions.c
+filters-colorize,Colori_ze...,,no-default,,filters-actions.c
+filters-component-extract,_Extract Component...,,no-default,,filters-actions.c
+filters-convolution-matrix,_Convolution Matrix...,,no-default,,filters-actions.c
+filters-cubism,_Cubism...,,no-default,,filters-actions.c
+filters-curves,_Curves...,,no-default,,filters-actions.c
+filters-deinterlace,_Deinterlace...,,no-default,,filters-actions.c
+filters-desaturate,_Desaturate...,,no-default,,filters-actions.c
+filters-difference-of-gaussians,Difference of _Gaussians...,,no-default,,filters-actions.c
+filters-diffraction-patterns,D_iffraction Patterns...,,no-default,,filters-actions.c
+filters-dilate,_Dilate,,no-default,,filters-actions.c
+filters-displace,_Displace...,,no-default,,filters-actions.c
+filters-distance-map,Distance _Map...,,no-default,,filters-actions.c
+filters-dither,Dithe_r...,,no-default,,filters-actions.c
+filters-dropshadow,_Drop Shadow...,,no-default,,filters-actions.c
+filters-edge,_Edge...,,no-default,,filters-actions.c
+filters-edge-laplace,_Laplace...,,no-default,,filters-actions.c
+filters-edge-neon,_Neon...,,no-default,,filters-actions.c
+filters-edge-sobel,_Sobel...,,no-default,,filters-actions.c
+filters-emboss,_Emboss...,,no-default,,filters-actions.c
+filters-engrave,En_grave...,,no-default,,filters-actions.c
+filters-erode,_Erode,,no-default,,filters-actions.c
+filters-exposure,E_xposure...,,no-default,,filters-actions.c
+filters-fattal-2002,_Fattal et al. 2002...,,no-default,,filters-actions.c
+filters-focus-blur,_Focus Blur...,,no-default,,filters-actions.c
+filters-fractal-trace,_Fractal Trace...,,no-default,,filters-actions.c
+filters-gaussian-blur,_Gaussian Blur...,,no-default,,filters-actions.c
+filters-gaussian-blur-selective,_Selective Gaussian Blur...,,no-default,,filters-actions.c
+filters-gegl-graph,_GEGL Graph...,,no-default,,filters-actions.c
+filters-grid,_Grid...,,no-default,,filters-actions.c
+filters-high-pass,_High Pass...,,no-default,,filters-actions.c
+filters-hue-chroma,Hue-_Chroma...,,no-default,,filters-actions.c
+filters-hue-saturation,Hue-_Saturation...,,no-default,,filters-actions.c
+filters-illusion,_Illusion...,,no-default,,filters-actions.c
+filters-image-gradient,_Image Gradient...,,no-default,,filters-actions.c
+filters-invert-linear,L_inear Invert,,no-default,,filters-actions.c
+filters-invert-perceptual,In_vert,,no-default,,filters-actions.c
+filters-invert-value,_Value Invert,,no-default,,filters-actions.c
+filters-kaleidoscope,_Kaleidoscope...,,no-default,,filters-actions.c
+filters-lens-blur,Le_ns Blur...,,no-default,,filters-actions.c
+filters-lens-distortion,Le_ns Distortion...,,no-default,,filters-actions.c
+filters-lens-flare,Lens _Flare...,,no-default,,filters-actions.c
+filters-levels,_Levels...,,no-default,,filters-actions.c
+filters-linear-sinusoid,_Linear Sinusoid...,,no-default,,filters-actions.c
+filters-little-planet,_Little Planet...,,no-default,,filters-actions.c
+filters-long-shadow,_Long Shadow...,,no-default,,filters-actions.c
+filters-mantiuk-2006,_Mantiuk 2006...,,no-default,,filters-actions.c
+filters-maze,_Maze...,,no-default,,filters-actions.c
+filters-mean-curvature-blur,Mean C_urvature Blur...,,no-default,,filters-actions.c
+filters-median-blur,_Median Blur...,,no-default,,filters-actions.c
+filters-mono-mixer,_Mono Mixer...,,no-default,,filters-actions.c
+filters-mosaic,_Mosaic...,,no-default,,filters-actions.c
+filters-motion-blur-circular,_Circular Motion Blur...,,no-default,,filters-actions.c
+filters-motion-blur-linear,_Linear Motion Blur...,,no-default,,filters-actions.c
+filters-motion-blur-zoom,_Zoom Motion Blur...,,no-default,,filters-actions.c
+filters-newsprint,_Newsprint...,,no-default,,filters-actions.c
+filters-noise-cell,_Cell Noise...,,no-default,,filters-actions.c
+filters-noise-cie-lch,_CIE lch Noise...,,no-default,,filters-actions.c
+filters-noise-hsv,HS_V Noise...,,no-default,,filters-actions.c
+filters-noise-hurl,_Hurl...,,no-default,,filters-actions.c
+filters-noise-perlin,Perlin _Noise...,,no-default,,filters-actions.c
+filters-noise-pick,_Pick...,,no-default,,filters-actions.c
+filters-noise-reduction,Noise R_eduction...,,no-default,,filters-actions.c
+filters-noise-rgb,_RGB Noise...,,no-default,,filters-actions.c
+filters-noise-simplex,_Simplex Noise...,,no-default,,filters-actions.c
+filters-noise-slur,_Slur...,,no-default,,filters-actions.c
+filters-noise-solid,_Solid Noise...,,no-default,,filters-actions.c
+filters-noise-spread,Sp_read...,,no-default,,filters-actions.c
+filters-normal-map,_Normal Map...,,no-default,,filters-actions.c
+filters-offset,_Offset...,<primary><shift>O,default-key,,filters-actions.c
+filters-oilify,Oili_fy...,,no-default,,filters-actions.c
+filters-panorama-projection,_Panorama Projection...,,no-default,,filters-actions.c
+filters-photocopy,_Photocopy...,,no-default,,filters-actions.c
+filters-pixelize,_Pixelize...,,no-default,,filters-actions.c
+filters-plasma,_Plasma...,,no-default,,filters-actions.c
+filters-polar-coordinates,P_olar Coordinates...,,no-default,,filters-actions.c
+filters-posterize,_Posterize...,,no-default,,filters-actions.c
+filters-recursive-transform,_Recursive Transform...,,no-default,,filters-actions.c
+filters-red-eye-removal,_Red Eye Removal...,,no-default,,filters-actions.c
+filters-reinhard-2005,_Reinhard 2005...,,no-default,,filters-actions.c
+filters-repeat,Re_peat Last,<primary>F,default-key,,filters-actions.c
+filters-reshow,R_e-Show Last,<primary><shift>F,default-key,,filters-actions.c
+filters-rgb-clip,RGB _Clip...,,no-default,,filters-actions.c
+filters-ripple,_Ripple...,,no-default,,filters-actions.c
+filters-saturation,Sat_uration...,,no-default,,filters-actions.c
+filters-semi-flatten,_Semi-Flatten...,,no-default,,filters-actions.c
+filters-sepia,_Sepia...,,no-default,,filters-actions.c
+filters-shadows-highlights,S_hadows-Highlights...,,no-default,,filters-actions.c
+filters-shift,_Shift...,,no-default,,filters-actions.c
+filters-sinus,_Sinus...,,no-default,,filters-actions.c
+filters-slic,_Simple Linear Iterative Clustering...,,no-default,,filters-actions.c
+filters-snn-mean,_Symmetric Nearest Neighbor...,,no-default,,filters-actions.c
+filters-softglow,_Softglow...,,no-default,,filters-actions.c
+filters-spherize,Spheri_ze...,,no-default,,filters-actions.c
+filters-spiral,S_piral...,,no-default,,filters-actions.c
+filters-stress,_Stress...,,no-default,,filters-actions.c
+filters-stretch-contrast,_Stretch Contrast...,,no-default,,filters-actions.c
+filters-stretch-contrast-hsv,_Stretch Contrast HSV,,no-default,,filters-actions.c
+filters-supernova,Super_nova...,,no-default,,filters-actions.c
+filters-threshold,_Threshold...,,no-default,,filters-actions.c
+filters-threshold-alpha,_Threshold Alpha...,,no-default,,filters-actions.c
+filters-tile-glass,_Glass Tile...,,no-default,,filters-actions.c
+filters-tile-paper,_Paper Tile...,,no-default,,filters-actions.c
+filters-tile-seamless,_Tile Seamless...,,no-default,,filters-actions.c
+filters-unsharp-mask,Sharpen (_Unsharp Mask)...,,no-default,,filters-actions.c
+filters-value-propagate,_Value Propagate...,,no-default,,filters-actions.c
+filters-variable-blur,_Variable Blur...,,no-default,,filters-actions.c
+filters-video-degradation,Vi_deo Degradation...,,no-default,,filters-actions.c
+filters-vignette,_Vignette...,,no-default,,filters-actions.c
+filters-waterpixels,_Waterpixels...,,no-default,,filters-actions.c
+filters-waves,_Waves...,,no-default,,filters-actions.c
+filters-whirl-pinch,W_hirl and Pinch...,,no-default,,filters-actions.c
+filters-wind,W_ind...,,no-default,,filters-actions.c
+fonts-refresh,_Rescan Font List,,no-default,,fonts-actions.c
+gradient-editor-blend-color,Ble_nd Endpoints' Colors,,no-default,,gradient-editor-actions.c
+gradient-editor-blend-opacity,Blend Endpoints' Opacit_y,,no-default,,gradient-editor-actions.c
+gradient-editor-blending-curved,_Curved,,no-default,,gradient-editor-actions.c
+gradient-editor-blending-func,blending-function,,no-default,,gradient-editor-actions.c
+gradient-editor-blending-linear,_Linear,,no-default,,gradient-editor-actions.c
+gradient-editor-blending-sine,_Sinusoidal,,no-default,,gradient-editor-actions.c
+gradient-editor-blending-sphere-decreasing,Spherical (_decreasing),,no-default,,gradient-editor-actions.c
+gradient-editor-blending-sphere-increasing,Spherical (i_ncreasing),,no-default,,gradient-editor-actions.c
+gradient-editor-blending-step,S_tep,,no-default,,gradient-editor-actions.c
+gradient-editor-blending-varies,(Varies),,no-default,,gradient-editor-actions.c
+gradient-editor-coloring-hsv-ccw,HSV (_counter-clockwise hue),,no-default,,gradient-editor-actions.c
+gradient-editor-coloring-hsv-cw,HSV (clockwise _hue),,no-default,,gradient-editor-actions.c
+gradient-editor-coloring-rgb,_RGB,,no-default,,gradient-editor-actions.c
+gradient-editor-coloring-type,coloring-type,,no-default,,gradient-editor-actions.c
+gradient-editor-coloring-varies,(Varies),,no-default,,gradient-editor-actions.c
+gradient-editor-delete,Delete,,no-default,,gradient-editor-actions.c
+gradient-editor-edit-active,Edit Active Gradient,,no-default,,gradient-editor-actions.c
+gradient-editor-flip,Flip,,no-default,,gradient-editor-actions.c
+gradient-editor-left-color,L_eft Endpoint's Color...,,no-default,,gradient-editor-actions.c
+gradient-editor-left-color-background,_Background Color,,no-default,,gradient-editor-actions.c
+gradient-editor-left-color-background-transparent,B_ackground Color (Transparent),,no-default,,gradient-editor-actions.c
+gradient-editor-left-color-fixed,_Fixed,,no-default,,gradient-editor-actions.c
+gradient-editor-left-color-foreground,F_oreground Color,,no-default,,gradient-editor-actions.c
+gradient-editor-left-color-foreground-transparent,Fo_reground Color (Transparent),,no-default,,gradient-editor-actions.c
+gradient-editor-left-color-type,Left Color Type,,no-default,,gradient-editor-actions.c
+gradient-editor-load-left-bg,_Background Color,,no-default,,gradient-editor-actions.c
+gradient-editor-load-left-color,_Load Left Color From,,no-default,,gradient-editor-actions.c
+gradient-editor-load-left-fg,_Foreground Color,,no-default,,gradient-editor-actions.c
+gradient-editor-load-left-left-neighbor,_Left Neighbor's Right Endpoint,,no-default,,gradient-editor-actions.c
+gradient-editor-load-left-right-endpoint,_Right Endpoint,,no-default,,gradient-editor-actions.c
+gradient-editor-load-right-bg,_Background Color,,no-default,,gradient-editor-actions.c
+gradient-editor-load-right-color,Load Right Color Fr_om,,no-default,,gradient-editor-actions.c
+gradient-editor-load-right-fg,_Foreground Color,,no-default,,gradient-editor-actions.c
+gradient-editor-load-right-left-endpoint,_Left Endpoint,,no-default,,gradient-editor-actions.c
+gradient-editor-load-right-right-neighbor,_Right Neighbor's Left Endpoint,,no-default,,gradient-editor-actions.c
+gradient-editor-recenter,Recenter,,no-default,,gradient-editor-actions.c
+gradient-editor-redistribute,Redistribute,,no-default,,gradient-editor-actions.c
+gradient-editor-replicate,Replicate,,no-default,,gradient-editor-actions.c
+gradient-editor-right-color,R_ight Endpoint's Color...,,no-default,,gradient-editor-actions.c
+gradient-editor-right-color-background,_Background Color,,no-default,,gradient-editor-actions.c
+gradient-editor-right-color-background-transparent,B_ackground Color (Transparent),,no-default,,gradient-editor-actions.c
+gradient-editor-right-color-fixed,_Fixed,,no-default,,gradient-editor-actions.c
+gradient-editor-right-color-foreground,F_oreground Color,,no-default,,gradient-editor-actions.c
+gradient-editor-right-color-foreground-transparent,Fo_reground Color (Transparent),,no-default,,gradient-editor-actions.c
+gradient-editor-right-color-type,Right Color Type,,no-default,,gradient-editor-actions.c
+gradient-editor-save-left-color,_Save Left Color To,,no-default,,gradient-editor-actions.c
+gradient-editor-save-right-color,Sa_ve Right Color To,,no-default,,gradient-editor-actions.c
+gradient-editor-split-midpoint,Split Midpoint,,no-default,,gradient-editor-actions.c
+gradient-editor-split-uniform,Split Uniformly,,no-default,,gradient-editor-actions.c
+gradient-editor-zoom-all,Zoom All,,no-default,,gradient-editor-actions.c
+gradient-editor-zoom-in,Zoom In,,no-default,,gradient-editor-actions.c
+gradient-editor-zoom-out,Zoom Out,,no-default,,gradient-editor-actions.c
+gradients-copy-location,Copy Gradient _Location,,no-default,,gradients-actions.c
+gradients-delete,_Delete Gradient,,no-default,,gradients-actions.c
+gradients-duplicate,D_uplicate Gradient,,no-default,,gradients-actions.c
+gradients-edit,_Edit Gradient...,,no-default,,gradients-actions.c
+gradients-new,_New Gradient,,no-default,,gradients-actions.c
+gradients-refresh,_Refresh Gradients,,no-default,,gradients-actions.c
+gradients-save-as-pov,Save as _POV-Ray...,,no-default,,gradients-actions.c
+gradients-show-in-file-manager,Show in _File Manager,,no-default,,gradients-actions.c
+help-context-help,_Context Help,<shift>F1,default-key,,help-actions.c
+help-help,_Help,F1,default-key,,help-actions.c
+image-color-profile-assign,_Assign Color Profile...,,no-default,,image-actions.c
+image-color-profile-convert,_Convert to Color Profile...,,no-default,,image-actions.c
+image-color-profile-discard,_Discard Color Profile,,no-default,,image-actions.c
+image-color-profile-save,_Save Color Profile to File...,,no-default,,image-actions.c
+image-color-profile-use-srgb,Use _sRGB Profile,,no-default,,image-actions.c
+image-configure-grid,Configure G_rid...,,no-default,,image-actions.c
+image-convert-double,64-bit floating point,,no-default,,image-actions.c
+image-convert-float,32-bit floating point,,no-default,,image-actions.c
+image-convert-grayscale,_Grayscale,,no-default,,image-actions.c
+image-convert-half,16-bit floating point,,no-default,,image-actions.c
+image-convert-indexed,_Indexed...,,no-default,,image-actions.c
+image-convert-linear,Linear light,,no-default,,image-actions.c
+image-convert-non-linear,Non-Linear,,no-default,,image-actions.c
+image-convert-perceptual,Perceptual (sRGB),,no-default,,image-actions.c
+image-convert-rgb,_RGB,,no-default,,image-actions.c
+image-convert-u16,16-bit integer,,no-default,,image-actions.c
+image-convert-u32,32-bit integer,,no-default,,image-actions.c
+image-convert-u8,8-bit integer,,no-default,,image-actions.c
+image-crop-to-content,Crop to C_ontent,,no-default,,image-actions.c
+image-crop-to-selection,_Crop to Selection,,no-default,,image-actions.c
+image-duplicate,_Duplicate,<primary>D,default-key,,image-actions.c
+image-flatten,_Flatten Image,,no-default,,image-actions.c
+image-flip-horizontal,Flip _Horizontally,,no-default,,image-actions.c
+image-flip-vertical,Flip _Vertically,,no-default,,image-actions.c
+image-merge-layers,Merge Visible _Layers...,<primary>M,default-key,,image-actions.c
+image-new,_New...,<primary>N,registered,새 이미지,image-actions.c
+image-print-size,_Print Size...,,no-default,,image-actions.c
+image-properties,Image Pr_operties,<alt>Return,default-key,,image-actions.c
+image-resize,Can_vas Size...,,no-default,,image-actions.c
+image-resize-to-layers,Fit Canvas to L_ayers,,no-default,,image-actions.c
+image-resize-to-selection,F_it Canvas to Selection,,no-default,,image-actions.c
+image-rotate-180,Rotate _180°,,no-default,,image-actions.c
+image-rotate-270,Rotate 90° counter-clock_wise,,no-default,,image-actions.c
+image-rotate-90,Rotate 90° _clockwise,,no-default,,image-actions.c
+image-scale,_Scale Image...,,no-default,,image-actions.c
+image-softproof-black-point-compensation,_Black Point Compensation,,no-default,,image-actions.c
+image-softproof-intent-absolute-colorimetric,_Absolute Colorimetric,,no-default,,image-actions.c
+image-softproof-intent-perceptual,_Perceptual,,no-default,,image-actions.c
+image-softproof-intent-relative-colorimetric,_Relative Colorimetric,,no-default,,image-actions.c
+image-softproof-intent-saturation,_Saturation,,no-default,,image-actions.c
+image-softproof-profile,_Soft-proof Profile...,,no-default,,image-actions.c
+images-delete,_Delete Image,,no-default,,images-actions.c
+images-new-view,_New View,,no-default,,images-actions.c
+images-raise-views,_Raise Views,,no-default,,images-actions.c
+layers-alpha-add,Add Alpha C_hannel,,no-default,,layers-actions.c
+layers-alpha-remove,_Remove Alpha Channel,,no-default,,layers-actions.c
+layers-alpha-selection-add,A_dd Alpha to Selection,,no-default,,layers-actions.c
+layers-alpha-selection-intersect,_Intersect Alpha with Selection,,no-default,,layers-actions.c
+layers-alpha-selection-replace,Al_pha to Selection,,no-default,,layers-actions.c
+layers-alpha-selection-subtract,_Subtract Alpha from Selection,,no-default,,layers-actions.c
+layers-anchor,_Anchor Floating Layer or Mask,<primary>H,default-key,,layers-actions.c
+layers-blend-space-auto,Auto,,no-default,,layers-actions.c
+layers-blend-space-rgb-linear,RGB (linear),,no-default,,layers-actions.c
+layers-blend-space-rgb-non-linear,RGB (from color profile),,no-default,,layers-actions.c
+layers-blend-space-rgb-perceptual,RGB (perceptual),,no-default,,layers-actions.c
+layers-color-tag-blue,Blue,,no-default,,layers-actions.c
+layers-color-tag-brown,Brown,,no-default,,layers-actions.c
+layers-color-tag-gray,Gray,,no-default,,layers-actions.c
+layers-color-tag-green,Green,,no-default,,layers-actions.c
+layers-color-tag-none,None,,no-default,,layers-actions.c
+layers-color-tag-orange,Orange,,no-default,,layers-actions.c
+layers-color-tag-red,Red,,no-default,,layers-actions.c
+layers-color-tag-violet,Violet,,no-default,,layers-actions.c
+layers-color-tag-yellow,Yellow,,no-default,,layers-actions.c
+layers-composite-mode-auto,Auto,,no-default,,layers-actions.c
+layers-composite-mode-clip-to-backdrop,Clip to Backdrop,,no-default,,layers-actions.c
+layers-composite-mode-clip-to-layer,Clip to Layer,,no-default,,layers-actions.c
+layers-composite-mode-intersection,Intersection,,no-default,,layers-actions.c
+layers-composite-mode-union,Union,,no-default,,layers-actions.c
+layers-composite-space-auto,Auto,,no-default,,layers-actions.c
+layers-composite-space-rgb-linear,RGB (linear),,no-default,,layers-actions.c
+layers-composite-space-rgb-non-linear,RGB (from color profile),,no-default,,layers-actions.c
+layers-composite-space-rgb-perceptual,RGB (perceptual),,no-default,,layers-actions.c
+layers-crop-to-content,Crop Layers to C_ontent,,no-default,,layers-actions.c
+layers-crop-to-selection,_Resize Layers to Selection,,no-default,,layers-actions.c
+layers-delete,_Delete Layers,,no-default,,layers-actions.c
+layers-duplicate,D_uplicate Layers,<primary><shift>D,registered,레이어 복제,layers-actions.c
+layers-edit,Default Edit Action,,no-default,,layers-actions.c
+layers-edit-attributes,_Edit Layer Attributes...,,no-default,,layers-actions.c
+layers-edit-text,Edit Te_xt on Canvas,,no-default,,layers-actions.c
+layers-edit-vector,Edit Vector on Canvas,,no-default,,layers-actions.c
+layers-flatten-image,_Flatten Image,,no-default,,layers-actions.c
+layers-lock-alpha,Lock Alph_a Channel,,no-default,,layers-actions.c
+layers-lock-content,L_ock Pixels of Layer,,no-default,,layers-actions.c
+layers-lock-position,L_ock Position of Layer,,no-default,,layers-actions.c
+layers-lower,_Lower Layers,,no-default,,layers-actions.c
+layers-lower-to-bottom,Layers to _Bottom,,no-default,,layers-actions.c
+layers-mask-add,Add La_yer Masks...,,no-default,,layers-actions.c
+layers-mask-add-button,Add La_yer Masks...,,no-default,,layers-actions.c
+layers-mask-add-last-values,Add La_yer Masks with Last Values,,no-default,,layers-actions.c
+layers-mask-apply,Apply Layer _Masks,,no-default,,layers-actions.c
+layers-mask-delete,Delete Layer Mas_ks,,no-default,,layers-actions.c
+layers-mask-disable,_Disable Layer Masks,,no-default,,layers-actions.c
+layers-mask-edit,_Edit Layer Mask,,no-default,,layers-actions.c
+layers-mask-selection-add,_Add Masks to Selection,,no-default,,layers-actions.c
+layers-mask-selection-intersect,_Intersect Masks with Selection,,no-default,,layers-actions.c
+layers-mask-selection-replace,_Masks to Selection,,no-default,,layers-actions.c
+layers-mask-selection-subtract,_Subtract Masks from Selection,,no-default,,layers-actions.c
+layers-mask-show,S_how Layer Masks,,no-default,,layers-actions.c
+layers-merge-down,Merge Do_wn,,no-default,,layers-actions.c
+layers-merge-down-button,Merge Do_wn,,no-default,,layers-actions.c
+layers-merge-group,Merge Layer Groups,,no-default,,layers-actions.c
+layers-merge-layers,Merge _Visible Layers...,,no-default,,layers-actions.c
+layers-merge-layers-last-values,Merge _Visible Layers,,no-default,,layers-actions.c
+layers-mode-first,Layer Mode: Select First,,no-default,,layers-actions.c
+layers-mode-last,Layer Mode: Select Last,,no-default,,layers-actions.c
+layers-mode-next,Layer Mode: Select Next,,no-default,,layers-actions.c
+layers-mode-previous,Layer Mode: Select Previous,,no-default,,layers-actions.c
+layers-new,_New Layer...,<primary><shift>N,registered,새 레이어,layers-actions.c
+layers-new-from-visible,New from _Visible,,no-default,,layers-actions.c
+layers-new-group,New Layer _Group,,no-default,,layers-actions.c
+layers-new-last-values,_New Layer,,no-default,,layers-actions.c
+layers-opacity-decrease,Layer Opacity: Make More Transparent,,no-default,,layers-actions.c
+layers-opacity-decrease-skip,Layer Opacity: Make 10% More Transparent,,no-default,,layers-actions.c
+layers-opacity-increase,Layer Opacity: Make More Opaque,,no-default,,layers-actions.c
+layers-opacity-increase-skip,Layer Opacity: Make 10% More Opaque,,no-default,,layers-actions.c
+layers-opacity-opaque,Layer Opacity: Make Completely Opaque,,no-default,,layers-actions.c
+layers-opacity-set,Layer Opacity: Set,,no-default,,layers-actions.c
+layers-opacity-transparent,Layer Opacity: Make Completely Transparent,,no-default,,layers-actions.c
+layers-raise,_Raise Layers,,no-default,,layers-actions.c
+layers-raise-to-top,Layers to _Top,,no-default,,layers-actions.c
+layers-rasterize,_Rasterize,,no-default,,layers-actions.c
+layers-resize,Layer B_oundary Size...,,no-default,,layers-actions.c
+layers-resize-to-image,Layers to _Image Size,,no-default,,layers-actions.c
+layers-revert-rasterize,_Revert Rasterize,,no-default,,layers-actions.c
+layers-scale,_Scale Layer...,,no-default,,layers-actions.c
+layers-select-bottom,Select _Bottom Layer,End,default-key,,layers-actions.c
+layers-select-flattened-next,Select Next Layers (flattened view),,no-default,,layers-actions.c
+layers-select-flattened-previous,Select Previous Layers (flattened view),,no-default,,layers-actions.c
+layers-select-next,Select _Next Layers,Next,registered,아래 레이어 선택,layers-actions.c
+layers-select-previous,Select _Previous Layers,Prior,registered,위 레이어 선택,layers-actions.c
+layers-select-top,Select _Top Layer,Home,default-key,,layers-actions.c
+layers-text-along-path,Text alon_g Path,,no-default,,layers-actions.c
+layers-text-to-path,Text to _Path,,no-default,,layers-actions.c
+layers-visible,Toggle Layer _Visibility,,no-default,,layers-actions.c
+mypaint-brushes-copy-location,Copy MyPaint Brush _Location,,no-default,,mypaint-brushes-actions.c
+mypaint-brushes-delete,_Delete MyPaint Brush,,no-default,,mypaint-brushes-actions.c
+mypaint-brushes-duplicate,D_uplicate MyPaint Brush,,no-default,,mypaint-brushes-actions.c
+mypaint-brushes-edit,_Edit MyPaint Brush...,,no-default,,mypaint-brushes-actions.c
+mypaint-brushes-new,_New MyPaint Brush,,no-default,,mypaint-brushes-actions.c
+mypaint-brushes-refresh,_Refresh MyPaint Brushes,,no-default,,mypaint-brushes-actions.c
+mypaint-brushes-show-in-file-manager,Show in _File Manager,,no-default,,mypaint-brushes-actions.c
+palette-editor-delete-color,_Delete Color,,no-default,,palette-editor-actions.c
+palette-editor-edit-active,Edit Active Palette,,no-default,,palette-editor-actions.c
+palette-editor-edit-color,_Edit Color...,,no-default,,palette-editor-actions.c
+palette-editor-new-color-bg,New Color from _BG,,no-default,,palette-editor-actions.c
+palette-editor-new-color-fg,New Color from _FG,,no-default,,palette-editor-actions.c
+palette-editor-zoom-all,Zoom _All,,no-default,,palette-editor-actions.c
+palette-editor-zoom-in,Zoom _In,,no-default,,palette-editor-actions.c
+palette-editor-zoom-out,Zoom _Out,,no-default,,palette-editor-actions.c
+palettes-copy-location,Copy Palette _Location,,no-default,,palettes-actions.c
+palettes-delete,_Delete Palette,,no-default,,palettes-actions.c
+palettes-duplicate,D_uplicate Palette,,no-default,,palettes-actions.c
+palettes-edit,_Edit Palette...,,no-default,,palettes-actions.c
+palettes-import,_Import Palette...,,no-default,,palettes-actions.c
+palettes-merge,_Merge Palettes...,,no-default,,palettes-actions.c
+palettes-new,_New Palette,,no-default,,palettes-actions.c
+palettes-refresh,_Refresh Palettes,,no-default,,palettes-actions.c
+palettes-show-in-file-manager,Show in _File Manager,,no-default,,palettes-actions.c
+paths-color-tag-blue,Blue,,no-default,,paths-actions.c
+paths-color-tag-brown,Brown,,no-default,,paths-actions.c
+paths-color-tag-gray,Gray,,no-default,,paths-actions.c
+paths-color-tag-green,Green,,no-default,,paths-actions.c
+paths-color-tag-none,None,,no-default,,paths-actions.c
+paths-color-tag-orange,Orange,,no-default,,paths-actions.c
+paths-color-tag-red,Red,,no-default,,paths-actions.c
+paths-color-tag-violet,Violet,,no-default,,paths-actions.c
+paths-color-tag-yellow,Yellow,,no-default,,paths-actions.c
+paths-copy,Co_py Paths,,no-default,,paths-actions.c
+paths-delete,_Delete Paths,,no-default,,paths-actions.c
+paths-duplicate,D_uplicate Paths,,no-default,,paths-actions.c
+paths-edit,Edit Pa_th,,no-default,,paths-actions.c
+paths-edit-attributes,_Edit Path Attributes...,,no-default,,paths-actions.c
+paths-export,E_xport Paths...,,no-default,,paths-actions.c
+paths-fill,Fill Pat_hs...,,no-default,,paths-actions.c
+paths-fill-last-values,Fill Paths,,no-default,,paths-actions.c
+paths-import,I_mport Path...,,no-default,,paths-actions.c
+paths-lock-content,L_ock Strokes of Path,,no-default,,paths-actions.c
+paths-lock-position,L_ock Position of Path,,no-default,,paths-actions.c
+paths-lower,_Lower Paths,,no-default,,paths-actions.c
+paths-lower-to-bottom,Lower Paths to _Bottom,,no-default,,paths-actions.c
+paths-merge-visible,Merge _Visible Paths,,no-default,,paths-actions.c
+paths-new,_New Path...,,no-default,,paths-actions.c
+paths-new-last-values,_New Path with last values,,no-default,,paths-actions.c
+paths-paste,Paste Pat_h,,no-default,,paths-actions.c
+paths-raise,_Raise Paths,,no-default,,paths-actions.c
+paths-raise-to-top,Raise Paths to _Top,,no-default,,paths-actions.c
+paths-select-bottom,Select _Bottom Path,,no-default,,paths-actions.c
+paths-select-next,Select _Next Path,,no-default,,paths-actions.c
+paths-select-previous,Select _Previous Path,,no-default,,paths-actions.c
+paths-select-top,Select _Top Path,,no-default,,paths-actions.c
+paths-selection-add,_Add Paths to Selection,,no-default,,paths-actions.c
+paths-selection-from-paths,Selection Fr_om Paths,<shift>V,default-key,,paths-actions.c
+paths-selection-intersect,_Intersect Paths with Selection,,no-default,,paths-actions.c
+paths-selection-replace,Paths to Sele_ction,,no-default,,paths-actions.c
+paths-selection-subtract,_Subtract Paths from Selection,,no-default,,paths-actions.c
+paths-selection-to-path,Selecti_on to Path,,no-default,,paths-actions.c
+paths-selection-to-path-advanced,Selection to Path (_Advanced),,no-default,,paths-actions.c
+paths-stroke,Stro_ke Paths...,,no-default,,paths-actions.c
+paths-stroke-last-values,Stro_ke Paths,,no-default,,paths-actions.c
+paths-to-vector-layer,Path to Vector Layer,,no-default,,paths-actions.c
+paths-visible,Toggle Path _Visibility,,no-default,,paths-actions.c
+patterns-copy-location,Copy Pattern _Location,,no-default,,patterns-actions.c
+patterns-delete,_Delete Pattern,,no-default,,patterns-actions.c
+patterns-duplicate,D_uplicate Pattern,,no-default,,patterns-actions.c
+patterns-edit,_Edit Pattern...,,no-default,,patterns-actions.c
+patterns-new,_New Pattern,,no-default,,patterns-actions.c
+patterns-open-as-image,_Open Pattern as Image,,no-default,,patterns-actions.c
+patterns-refresh,_Refresh Patterns,,no-default,,patterns-actions.c
+patterns-show-in-file-manager,Show in _File Manager,,no-default,,patterns-actions.c
+plug-in-reset-all,Reset all _Filters,,no-default,,plug-in-actions.c
+quick-mask-configure,_Configure Color and Opacity...,,no-default,,quick-mask-actions.c
+quick-mask-invert-off,Mask _Unselected Areas,,no-default,,quick-mask-actions.c
+quick-mask-invert-on,Mask _Selected Areas,,no-default,,quick-mask-actions.c
+quick-mask-toggle,Toggle _Quick Mask,<shift>Q,registered,빠른 마스크 켜기·끄기,quick-mask-actions.c
+sample-points-sample-merged,_Sample Merged,,no-default,,sample-points-actions.c
+select-all,_All,<primary>A,registered,전체 선택,select-actions.c
+select-border,Bo_rder...,,no-default,,select-actions.c
+select-copy-float,_Copy and Float,,no-default,,select-actions.c
+select-cut-float,Cu_t and Float,<primary><shift>L,default-key,,select-actions.c
+select-feather,Fea_ther...,,no-default,,select-actions.c
+select-fill,_Fill Selection Outline...,,no-default,,select-actions.c
+select-fill-last-values,_Fill Selection Outline with last values,,no-default,,select-actions.c
+select-flood,Re_move Holes,,no-default,,select-actions.c
+select-grow,_Grow...,,no-default,,select-actions.c
+select-invert,_Invert,<primary>I,registered,선택 반전,select-actions.c
+select-none,_None,<primary><shift>A,registered,선택 해제,select-actions.c
+select-save,Save to _Channel,,no-default,,select-actions.c
+select-sharpen,_Sharpen,,no-default,,select-actions.c
+select-shrink,S_hrink...,,no-default,,select-actions.c
+select-stroke,_Stroke Selection...,,no-default,,select-actions.c
+select-stroke-last-values,_Stroke Selection with last values,,no-default,,select-actions.c
+templates-create-image,_Create Image from Template,,no-default,,templates-actions.c
+templates-delete,_Delete Template,,no-default,,templates-actions.c
+templates-duplicate,D_uplicate Template...,,no-default,,templates-actions.c
+templates-edit,_Edit Template...,,no-default,,templates-actions.c
+templates-new,_New Template...,,no-default,,templates-actions.c
+text-editor-clear,Clear,,no-default,,text-editor-actions.c
+text-editor-direction-ltr,LTR,,no-default,,text-editor-actions.c
+text-editor-direction-rtl,RTL,,no-default,,text-editor-actions.c
+text-editor-direction-ttb-ltr,TTB-LTR,,no-default,,text-editor-actions.c
+text-editor-direction-ttb-ltr-upright,TTB-LTR-UPRIGHT,,no-default,,text-editor-actions.c
+text-editor-direction-ttb-rtl,TTB-RTL,,no-default,,text-editor-actions.c
+text-editor-direction-ttb-rtl-upright,TTB-RTL-UPRIGHT,,no-default,,text-editor-actions.c
+text-editor-load,Open,,no-default,,text-editor-actions.c
+text-tool-clear,Cl_ear,,no-default,,text-tool-actions.c
+text-tool-copy,_Copy,<primary>C,default-key,,text-tool-actions.c
+text-tool-cut,Cu_t,<primary>X,default-key,,text-tool-actions.c
+text-tool-delete,_Delete,,no-default,,text-tool-actions.c
+text-tool-direction-ltr,From left to right,,no-default,,text-tool-actions.c
+text-tool-direction-rtl,From right to left,,no-default,,text-tool-actions.c
+text-tool-direction-ttb-ltr,"Vertical, left to right (mixed orientation)",,no-default,,text-tool-actions.c
+text-tool-direction-ttb-ltr-upright,"Vertical, left to right (upright orientation)",,no-default,,text-tool-actions.c
+text-tool-direction-ttb-rtl,"Vertical, right to left (mixed orientation)",,no-default,,text-tool-actions.c
+text-tool-direction-ttb-rtl-upright,"Vertical, right to left (upright orientation)",,no-default,,text-tool-actions.c
+text-tool-load,_Open text file...,,no-default,,text-tool-actions.c
+text-tool-paste,_Paste,<primary>V,default-key,,text-tool-actions.c
+text-tool-paste-unformatted,Paste un_formatted text,<primary><shift>V,default-key,,text-tool-actions.c
+text-tool-restore-on-canvas-editor-position,Restore On-Canvas Editor Position,,no-default,,text-tool-actions.c
+text-tool-text-along-path,Text _along Path,,no-default,,text-tool-actions.c
+text-tool-text-to-path,Text to _Path,,no-default,,text-tool-actions.c
+text-tool-toggle-bold,_Bold,<primary>B,default-key,,text-tool-actions.c
+text-tool-toggle-italic,_Italic,<primary>I,default-key,,text-tool-actions.c
+text-tool-toggle-underline,_Underline,<primary>U,default-key,,text-tool-actions.c
+tool-options-reset,R_eset Tool Options,,no-default,,tool-options-actions.c
+tool-options-reset-all,Reset _all Tool Options,,no-default,,tool-options-actions.c
+tool-options-save-new-preset,_New Tool Preset...,,no-default,,tool-options-actions.c
+tool-path-delete-anchor,_Delete Anchor,,no-default,,tool-path-actions.c
+tool-path-delete-segment,Delete _Segment,,no-default,,tool-path-actions.c
+tool-path-insert-anchor,_Insert Anchor,,no-default,,tool-path-actions.c
+tool-path-reverse-stroke,_Reverse Stroke,,no-default,,tool-path-actions.c
+tool-path-shift-start,Shift S_tart,,no-default,,tool-path-actions.c
+tool-preset-editor-edit-active,Edit Active Tool Preset,,no-default,,tool-preset-editor-actions.c
+tool-preset-editor-restore,_Restore Tool Preset,,no-default,,tool-preset-editor-actions.c
+tool-preset-editor-save,_Save Tool Options to Preset,,no-default,,tool-preset-editor-actions.c
+tool-presets-copy-location,Copy Tool Preset _Location,,no-default,,tool-presets-actions.c
+tool-presets-delete,_Delete Tool Preset,,no-default,,tool-presets-actions.c
+tool-presets-duplicate,D_uplicate Tool Preset,,no-default,,tool-presets-actions.c
+tool-presets-edit,_Edit Tool Preset...,,no-default,,tool-presets-actions.c
+tool-presets-new,_New Tool Preset,,no-default,,tool-presets-actions.c
+tool-presets-refresh,_Refresh Tool Presets,,no-default,,tool-presets-actions.c
+tool-presets-restore,_Restore Tool Preset,,no-default,,tool-presets-actions.c
+tool-presets-save,_Save Tool Options to Preset,,no-default,,tool-presets-actions.c
+tool-presets-show-in-file-manager,Show in _File Manager,,no-default,,tool-presets-actions.c
+tools-airbrush,_Airbrush,A,default-key,,gimpairbrushtool.c
+tools-airbrush-flow-decrease,Airbrush Flow: Decrease by 1,,no-default,,tools-actions.c
+tools-airbrush-flow-decrease-skip,Airbrush Flow: Decrease by 10,,no-default,,tools-actions.c
+tools-airbrush-flow-increase,Airbrush Flow: Increase by 1,,no-default,,tools-actions.c
+tools-airbrush-flow-increase-skip,Airbrush Flow: Increase by 10,,no-default,,tools-actions.c
+tools-airbrush-flow-maximum,Airbrush Flow: Set to Maximum,,no-default,,tools-actions.c
+tools-airbrush-flow-minimum,Airbrush Flow: Set to Minimum,,no-default,,tools-actions.c
+tools-airbrush-flow-set,Airbrush Flow: Set,,no-default,,tools-actions.c
+tools-airbrush-rate-decrease,Airbrush Rate: Decrease by 1,,no-default,,tools-actions.c
+tools-airbrush-rate-decrease-skip,Airbrush Rate: Decrease by 10,,no-default,,tools-actions.c
+tools-airbrush-rate-increase,Airbrush Rate: Increase by 1,,no-default,,tools-actions.c
+tools-airbrush-rate-increase-skip,Airbrush Rate: Increase by 10,,no-default,,tools-actions.c
+tools-airbrush-rate-maximum,Airbrush Rate: Set to Maximum,,no-default,,tools-actions.c
+tools-airbrush-rate-minimum,Airbrush Rate: Set to Minimum,,no-default,,tools-actions.c
+tools-airbrush-rate-set,Airbrush Rate: Set,,no-default,,tools-actions.c
+tools-align,_Align and Distribute,Q,default-key,,gimpaligntool.c
+tools-angle-decrease,Tool's Angle: Decrease by 1°,,no-default,,tools-actions.c
+tools-angle-decrease-percent,Tool's Angle: Decrease Relative,,no-default,,tools-actions.c
+tools-angle-decrease-skip,Tool's Angle: Decrease by 15°,,no-default,,tools-actions.c
+tools-angle-increase,Tool's Angle: Increase by 1°,,no-default,,tools-actions.c
+tools-angle-increase-percent,Tool's Angle: Increase Relative,,no-default,,tools-actions.c
+tools-angle-increase-skip,Tool's Angle: Increase by 15°,,no-default,,tools-actions.c
+tools-angle-maximum,Tool's Angle: Maximize,,no-default,,tools-actions.c
+tools-angle-minimum,Tool's Angle: Minimize,,no-default,,tools-actions.c
+tools-angle-set,Tool's Angle: Set,,no-default,,tools-actions.c
+tools-angle-set-to-default,Tool's Angle: Set Angle To Default Value,,no-default,,tools-actions.c
+tools-aspect-decrease,Tool's Aspect Ratio: Decrease by 0.1,,no-default,,tools-actions.c
+tools-aspect-decrease-percent,Tool's Aspect Ratio: Decrease Relative,,no-default,,tools-actions.c
+tools-aspect-decrease-skip,Tool's Aspect Ratio: Decrease by 1,,no-default,,tools-actions.c
+tools-aspect-increase,Tool's Aspect Ratio: Increase by 0.1,,no-default,,tools-actions.c
+tools-aspect-increase-percent,Tool's Aspect Ratio: Increase Relative,,no-default,,tools-actions.c
+tools-aspect-increase-skip,Tool's Aspect Ratio: Increase by 1,,no-default,,tools-actions.c
+tools-aspect-maximum,Tool's Aspect Ratio: Maximize,,no-default,,tools-actions.c
+tools-aspect-minimum,Tool's Aspect Ratio: Minimize,,no-default,,tools-actions.c
+tools-aspect-set,Tool's Aspect Ratio: Set,,no-default,,tools-actions.c
+tools-aspect-set-to-default,Tool's Aspect Ratio: Set To Default Value,,no-default,,tools-actions.c
+tools-brightness-contrast,B_rightness-Contrast...,,no-default,,gimpbrightnesscontrasttool.c
+tools-bucket-fill,_Bucket Fill,<shift>B,registered,채우기,gimpbucketfilltool.c
+tools-by-color-select,_By Color Select,<shift>O,default-key,,gimpbycolorselecttool.c
+tools-by-color-select-short,_By Color,,no-default,,tools-actions.c
+tools-cage,_Cage Transform,<shift>G,default-key,,gimpcagetool.c
+tools-clone,_Clone,C,default-key,,gimpclonetool.c
+tools-color-average-radius-set,Set Color Picker Radius,,no-default,,tools-actions.c
+tools-color-picker,C_olor Picker,O,registered,색상 추출,gimpcolorpickertool.c
+tools-convolve,Bl_ur / Sharpen,<shift>U,default-key,,gimpconvolvetool.c
+tools-crop,_Crop,<shift>C,registered,자르기,gimpcroptool.c
+tools-curves,_Curves...,,no-default,,gimpcurvestool.c
+tools-dodge-burn,Dod_ge / Burn,<shift>D,default-key,,gimpdodgeburntool.c
+tools-ellipse-select,_Ellipse Select,E,registered,타원 선택,gimpellipseselecttool.c
+tools-eraser,_Eraser,<shift>E,registered,지우개,gimperasertool.c
+tools-flip,_Flip,<shift>F,default-key,,gimpfliptool.c
+tools-force-decrease,Tool's Force: Decrease by 1,,no-default,,tools-actions.c
+tools-force-decrease-percent,Tool's Force: Decrease Relative,,no-default,,tools-actions.c
+tools-force-decrease-skip,Tool's Force: Decrease by 10,,no-default,,tools-actions.c
+tools-force-increase,Tool's Force: Increase by 1,,no-default,,tools-actions.c
+tools-force-increase-percent,Tool's Force: Increase Relative,,no-default,,tools-actions.c
+tools-force-increase-skip,Tool's Force: Increase by 10,,no-default,,tools-actions.c
+tools-force-maximum,Tool's Force: Maximize,,no-default,,tools-actions.c
+tools-force-minimum,Tool's Force: Minimize,,no-default,,tools-actions.c
+tools-force-set,Tool's Force: Set,,no-default,,tools-actions.c
+tools-force-set-to-default,Tool's Force: Set to Default Value,,no-default,,tools-actions.c
+tools-foreground-select,F_oreground Select,,no-default,,gimpforegroundselecttool.c
+tools-foreground-select-brush-size-set,Set Foreground Select Brush Size,,no-default,,tools-actions.c
+tools-free-select,_Free Select,F,registered,자유 선택,gimpfreeselecttool.c
+tools-fuzzy-select,Fu_zzy Select,U,registered,퍼지 선택,gimpfuzzyselecttool.c
+tools-gegl,_GEGL Operation...,,no-default,,gimpgegltool.c
+tools-gradient,Gra_dient,G,registered,그라디언트,gimpgradienttool.c
+tools-handle-transform,_Handle Transform,<shift>L,default-key,,gimphandletransformtool.c
+tools-hardness-decrease,Tool's Hardness: Decrease by 1,,no-default,,tools-actions.c
+tools-hardness-decrease-percent,Tool's Hardness: Decrease Relative,,no-default,,tools-actions.c
+tools-hardness-decrease-skip,Tool's Hardness: Decrease by 10,,no-default,,tools-actions.c
+tools-hardness-increase,Tool's Hardness: Increase by 1,,no-default,,tools-actions.c
+tools-hardness-increase-percent,Tool's Hardness: Increase Relative,,no-default,,tools-actions.c
+tools-hardness-increase-skip,Tool's Hardness: Increase by 10,,no-default,,tools-actions.c
+tools-hardness-maximum,Tool's Hardness: Maximize,,no-default,,tools-actions.c
+tools-hardness-minimum,Tool's Hardness: Minimize,,no-default,,tools-actions.c
+tools-hardness-set,Tool's Hardness: Set,,no-default,,tools-actions.c
+tools-hardness-set-to-default,Tool's Hardness: Set to Default Value,,no-default,,tools-actions.c
+tools-heal,_Heal,H,default-key,,gimphealtool.c
+tools-ink,In_k,K,default-key,,gimpinktool.c
+tools-ink-blob-angle-set,Set Ink Blob Angle,,no-default,,tools-actions.c
+tools-ink-blob-aspect-set,Set Ink Blob Aspect,,no-default,,tools-actions.c
+tools-ink-blob-pixel-size-set,Set Ink Blob Size in Pixel,,no-default,,tools-actions.c
+tools-ink-blob-size-set,Set Ink Blob Size,,no-default,,tools-actions.c
+tools-iscissors,_Scissors Select,I,default-key,,gimpiscissorstool.c
+tools-levels,_Levels...,,no-default,,gimplevelstool.c
+tools-measure,_Measure,<shift>M,default-key,,gimpmeasuretool.c
+tools-move,_Move,M,registered,이동,gimpmovetool.c
+tools-mypaint-brush,M_yPaint Brush,Y,default-key,,gimpmybrushtool.c
+tools-mypaint-brush-hardness-set,Set MyPaint Brush Hardness,,no-default,,tools-actions.c
+tools-mypaint-brush-pixel-size-set,Set MyPaint Brush Diameter in Pixel,,no-default,,tools-actions.c
+tools-mypaint-brush-radius-set,Set MyPaint Brush Radius,,no-default,,tools-actions.c
+tools-n-point-deformation,_N-Point Deformation,<shift>N,default-key,,gimpnpointdeformationtool.c
+tools-object-1-first,First Object 1,,no-default,,tools-actions.c
+tools-object-1-last,Last Object 1,,no-default,,tools-actions.c
+tools-object-1-next,Next Object 1,,no-default,,tools-actions.c
+tools-object-1-previous,Previous Object 1,,no-default,,tools-actions.c
+tools-object-1-set,Select Object 1 by Index,,no-default,,tools-actions.c
+tools-object-2-first,First Object 2,,no-default,,tools-actions.c
+tools-object-2-last,Last Object 2,,no-default,,tools-actions.c
+tools-object-2-next,Next Object 2,,no-default,,tools-actions.c
+tools-object-2-previous,Previous Object 2,,no-default,,tools-actions.c
+tools-object-2-set,Select Object 2 by Index,,no-default,,tools-actions.c
+tools-offset,_Offset...,,no-default,,gimpoffsettool.c
+tools-opacity-decrease,Tool's Opacity: Decrease by 1,less,registered,도구 불투명도 낮추기,tools-actions.c
+tools-opacity-decrease-percent,Tool's Opacity: Decrease Relative,,no-default,,tools-actions.c
+tools-opacity-decrease-skip,Tool's Opacity: Decrease by 10,<primary>less,default-key,,tools-actions.c
+tools-opacity-increase,Tool's Opacity: Increase by 1,greater,registered,도구 불투명도 높이기,tools-actions.c
+tools-opacity-increase-percent,Tool's Opacity: Increase Relative,,no-default,,tools-actions.c
+tools-opacity-increase-skip,Tool's Opacity: Increase by 10,<primary>greater,default-key,,tools-actions.c
+tools-opacity-maximum,Tool's Opacity: Maximize,,no-default,,tools-actions.c
+tools-opacity-minimum,Tool's Opacity: Minimize,,no-default,,tools-actions.c
+tools-opacity-set,Tool's Opacity: Set,,no-default,,tools-actions.c
+tools-opacity-set-to-default,Tool's Opacity: Set to Default Value,,no-default,,tools-actions.c
+tools-paint-select,P_aint Select,,no-default,,gimppaintselecttool.c
+tools-paint-select-pixel-size-set,Set Paint Select Brush Size in Pixel,,no-default,,tools-actions.c
+tools-paintbrush,_Paintbrush,P,registered,브러시,gimppaintbrushtool.c
+tools-paintbrush-angle-set,Set Brush Angle,,no-default,,tools-actions.c
+tools-paintbrush-aspect-ratio-set,Set Brush Aspect Ratio,,no-default,,tools-actions.c
+tools-paintbrush-force-set,Set Brush Force,,no-default,,tools-actions.c
+tools-paintbrush-hardness-set,Set Brush Hardness,,no-default,,tools-actions.c
+tools-paintbrush-pixel-size-set,Set Brush Size in Pixel,,no-default,,tools-actions.c
+tools-paintbrush-size-set,Set Brush Size,,no-default,,tools-actions.c
+tools-paintbrush-spacing-set,Set Brush Spacing,,no-default,,tools-actions.c
+tools-path,Pat_hs,b,default-key,,gimppathtool.c
+tools-pencil,Pe_ncil,N,registered,연필,gimppenciltool.c
+tools-perspective,_Perspective,<shift>P,default-key,,gimpperspectivetool.c
+tools-perspective-clone,_Perspective Clone,,no-default,,gimpperspectiveclonetool.c
+tools-rect-select,_Rectangle Select,R,registered,사각형 선택,gimprectangleselecttool.c
+tools-rotate,_Rotate,<shift>R,registered,회전,gimprotatetool.c
+tools-rotate-arbitrary,_Arbitrary Rotation...,,no-default,,tools-actions.c
+tools-rotate-image-arbitrary,_Arbitrary Rotation...,,no-default,,tools-actions.c
+tools-scale,_Scale,<shift>S,registered,크기 조절,gimpscaletool.c
+tools-seamless-clone,_Seamless Clone,,no-default,,gimpseamlessclonetool.c
+tools-shear,S_hear,<shift>H,default-key,,gimpsheartool.c
+tools-size-decrease,Tool's Size: Decrease by 1,bracketleft,registered,크기 줄이기,tools-actions.c
+tools-size-decrease-percent,Tool's Size: Decrease Relative,,no-default,,tools-actions.c
+tools-size-decrease-skip,Tool's Size: Decrease by 10,braceleft,default-key,,tools-actions.c
+tools-size-increase,Tool's Size: Increase by 1,bracketright,registered,크기 늘리기,tools-actions.c
+tools-size-increase-percent,Tool's Size: Increase Relative,,no-default,,tools-actions.c
+tools-size-increase-skip,Tool's Size: Increase by 10,braceright,default-key,,tools-actions.c
+tools-size-maximum,Tool's Size: Maximize,,no-default,,tools-actions.c
+tools-size-minimum,Tool's Size: Minimize,,no-default,,tools-actions.c
+tools-size-set,Tool's Size: Set,,no-default,,tools-actions.c
+tools-size-set-to-default,Tool's Size: Set to Default Value,backslash,registered,크기 기본값 복원,tools-actions.c
+tools-smudge,_Smudge,S,default-key,,gimpsmudgetool.c
+tools-spacing-decrease,Tool's Spacing: Decrease by 1,,no-default,,tools-actions.c
+tools-spacing-decrease-percent,Tool's Spacing: Decrease Relative,,no-default,,tools-actions.c
+tools-spacing-decrease-skip,Tool's Spacing: Decrease by 10,,no-default,,tools-actions.c
+tools-spacing-increase,Tool's Spacing: Increase by 1,,no-default,,tools-actions.c
+tools-spacing-increase-percent,Tool's Spacing: Increase Relative,,no-default,,tools-actions.c
+tools-spacing-increase-skip,Tool's Spacing: Increase by 10,,no-default,,tools-actions.c
+tools-spacing-maximum,Tool's Spacing: Maximize,,no-default,,tools-actions.c
+tools-spacing-minimum,Tool's Spacing: Minimize,,no-default,,tools-actions.c
+tools-spacing-set,Tool's Spacing: Set,,no-default,,tools-actions.c
+tools-spacing-set-to-default,Tool's Spacing: Set To Default Value,,no-default,,tools-actions.c
+tools-swap,Activate _Last Tool,<shift>X,default-key,,tools-actions.c
+tools-text,Te_xt,T,registered,텍스트,gimptexttool.c
+tools-threshold,_Threshold...,,no-default,,gimpthresholdtool.c
+tools-transform-3d,_3D Transform,<shift>W,default-key,,gimptransform3dtool.c
+tools-transform-preview-opacity-set,Set Transform Tool Preview Opacity,,no-default,,tools-actions.c
+tools-unified-transform,_Unified Transform,<shift>T,default-key,,gimpunifiedtransformtool.c
+tools-warp,_Warp Transform,W,default-key,,gimpwarptool.c
+tools-warp-effect-hardness-set,Set Warp Effect Hardness,,no-default,,tools-actions.c
+tools-warp-effect-pixel-size-set,Set Warp Effect Size in Pixel,,no-default,,tools-actions.c
+tools-warp-effect-size-set,Set Warp Effect Size,,no-default,,tools-actions.c
+tools-zoom,_Zoom,Z,default-key,,gimpmagnifytool.c
+view-close,_Close View,<primary>W,default-key,,view-actions.c
+view-color-management-enable,_Color-Manage this View,,no-default,,view-actions.c
+view-color-management-reset,As in _Preferences,,no-default,,view-actions.c
+view-color-management-softproof,_Proof Colors,,no-default,,view-actions.c
+view-display-black-point-compensation,_Black Point Compensation,,no-default,,view-actions.c
+view-display-filters,Display _Filters...,,no-default,,view-actions.c
+view-display-intent-absolute-colorimetric,_Absolute Colorimetric,,no-default,,view-actions.c
+view-display-intent-perceptual,_Perceptual,,no-default,,view-actions.c
+view-display-intent-relative-colorimetric,_Relative Colorimetric,,no-default,,view-actions.c
+view-display-intent-saturation,_Saturation,,no-default,,view-actions.c
+view-dot-for-dot,_Dot for Dot,,no-default,,view-actions.c
+view-flip-horizontally,Flip _Horizontally,,no-default,,view-actions.c
+view-flip-reset,_Reset Flipping,,no-default,,view-actions.c
+view-flip-vertically,Flip _Vertically,,no-default,,view-actions.c
+view-fullscreen,Fullscr_een,F11,default-key,,view-actions.c
+view-navigation-window,Na_vigation Window,,no-default,,view-actions.c
+view-new,_New View,,no-default,,view-actions.c
+view-open-display,_Open Display...,,no-default,,view-actions.c
+view-padding-color-custom,_Custom Color...,,no-default,,view-actions.c
+view-padding-color-dark-check,_Dark Check Color,,no-default,,view-actions.c
+view-padding-color-in-show-all,"Keep Padding in ""Show _All"" Mode",,no-default,,view-actions.c
+view-padding-color-light-check,_Light Check Color,,no-default,,view-actions.c
+view-padding-color-prefs,As in _Preferences,,no-default,,view-actions.c
+view-padding-color-theme,From _Theme,,no-default,,view-actions.c
+view-reset,_Reset Flip & Rotate,exclam,default-key,,view-actions.c
+view-rotate-15,Rotate 15° _clockwise,,no-default,,view-actions.c
+view-rotate-180,Rotate _180°,,no-default,,view-actions.c
+view-rotate-270,Rotate 90° counter-clock_wise,,no-default,,view-actions.c
+view-rotate-345,Rotate 15° counter-clock_wise,,no-default,,view-actions.c
+view-rotate-90,Rotate 90° _clockwise,,no-default,,view-actions.c
+view-rotate-other,Othe_r rotation angle...,,no-default,,view-actions.c
+view-rotate-reset,_Reset Rotate,,no-default,,view-actions.c
+view-rotate-set-absolute,Display Rotation Absolute Angle Set,,no-default,,view-actions.c
+view-scroll-bottom-border,Scroll to bottom border,,no-default,,view-actions.c
+view-scroll-center,C_enter Image in Window,<shift>J,default-key,,view-actions.c
+view-scroll-down,Scroll down,,no-default,,view-actions.c
+view-scroll-horizontal,Set horizontal scroll offset,,no-default,,view-actions.c
+view-scroll-left,Scroll left,,no-default,,view-actions.c
+view-scroll-left-border,Scroll to left border,,no-default,,view-actions.c
+view-scroll-page-down,Scroll page down,,no-default,,view-actions.c
+view-scroll-page-left,Scroll page left,,no-default,,view-actions.c
+view-scroll-page-right,Scroll page right,,no-default,,view-actions.c
+view-scroll-page-up,Scroll page up,,no-default,,view-actions.c
+view-scroll-right,Scroll right,,no-default,,view-actions.c
+view-scroll-right-border,Scroll to right border,,no-default,,view-actions.c
+view-scroll-top-border,Scroll to top border,,no-default,,view-actions.c
+view-scroll-up,Scroll up,,no-default,,view-actions.c
+view-scroll-vertical,Set vertical scroll offset,,no-default,,view-actions.c
+view-show-all,Show _All,,no-default,,view-actions.c
+view-show-canvas-boundary,Show Canvas Bounda_ry,,no-default,,view-actions.c
+view-show-grid,S_how Grid,,no-default,,view-actions.c
+view-show-guides,Show _Guides,<primary><shift>T,default-key,,view-actions.c
+view-show-layer-boundary,Show _Layer Boundary,,no-default,,view-actions.c
+view-show-menubar,Show _Menubar,,no-default,,view-actions.c
+view-show-rulers,Show R_ulers,<primary><shift>R,default-key,,view-actions.c
+view-show-sample-points,Sh_ow Sample Points,,no-default,,view-actions.c
+view-show-scrollbars,Show Scroll_bars,,no-default,,view-actions.c
+view-show-selection,Show _Selection,<primary>T,registered,선택 영역 테두리 표시 전환,view-actions.c
+view-show-statusbar,Show S_tatusbar,,no-default,,view-actions.c
+view-shrink-wrap,Shrink _Wrap,<primary>J,default-key,,view-actions.c
+view-snap-to-bbox,Snap to _Bounding Boxes,,no-default,,view-actions.c
+view-snap-to-canvas,Snap to _Canvas Edges,,no-default,,view-actions.c
+view-snap-to-equidistance,Snap to _Equidistance,,no-default,,view-actions.c
+view-snap-to-grid,Sna_p to Grid,,no-default,,view-actions.c
+view-snap-to-guides,Snap to Gu_ides,,no-default,,view-actions.c
+view-snap-to-path,Snap t_o Active Path,,no-default,,view-actions.c
+view-softproof-gamut-check,_Mark Out Of Gamut Colors,,no-default,,view-actions.c
+view-zoom,Set zoom factor,,no-default,,view-actions.c
+view-zoom-1-1,Zoom 1:1 (100%),1 | KP_1,registered,100% 보기,view-actions.c
+view-zoom-1-16,Zoom 1:16 (6.25%),<shift>5 | <shift>KP_5,default-key,,view-actions.c
+view-zoom-1-2,Zoom 1:2 (50%),<shift>2 | <shift>KP_2,default-key,,view-actions.c
+view-zoom-1-4,Zoom 1:4 (25%),<shift>3 | <shift>KP_3,default-key,,view-actions.c
+view-zoom-1-8,Zoom 1:8 (12.5%),<shift>4 | <shift>KP_4,default-key,,view-actions.c
+view-zoom-16-1,Zoom 16:1 (1600%),5 | KP_5,default-key,,view-actions.c
+view-zoom-2-1,Zoom 2:1 (200%),2 | KP_2,default-key,,view-actions.c
+view-zoom-4-1,Zoom 4:1 (400%),3 | KP_3,default-key,,view-actions.c
+view-zoom-8-1,Zoom 8:1 (800%),4 | KP_4,default-key,,view-actions.c
+view-zoom-fill,Fi_ll Window,,no-default,,view-actions.c
+view-zoom-fit-in,_Fit Image in Window,<primary><shift>J,registered,창에 맞추기,view-actions.c
+view-zoom-in,Zoom _In,plus | KP_Add | ZoomIn,registered,확대,view-actions.c
+view-zoom-in-skip,Zoom in a lot,,no-default,,view-actions.c
+view-zoom-maximum,Zoom in as far as possible,,no-default,,view-actions.c
+view-zoom-minimum,Zoom out as far as possible,,no-default,,view-actions.c
+view-zoom-other,Set a custom zoom factor,,no-default,,view-actions.c
+view-zoom-out,Zoom _Out,minus | KP_Subtract | ZoomOut,registered,축소,view-actions.c
+view-zoom-out-skip,Zoom out a lot,,no-default,,view-actions.c
+view-zoom-revert,Re_vert Zoom,grave,default-key,,view-actions.c
+view-zoom-selection,Zoom to _Selection,,no-default,,view-actions.c
+windows-hide-docks,_Hide Docks,,no-default,,windows-actions.c
+windows-show-display-next,Next Image,<alt>Tab | Forward,default-key,,windows-actions.c
+windows-show-display-previous,Previous Image,<alt><shift>Tab | Back,default-key,,windows-actions.c
+windows-show-tabs,_Show Tabs,,no-default,,windows-actions.c
+windows-tab-position,_Tabs Position,,no-default,,windows-actions.c
+windows-tabs-position-bottom,_Bottom,,no-default,,windows-actions.c
+windows-tabs-position-left,_Left,,no-default,,windows-actions.c
+windows-tabs-position-right,_Right,,no-default,,windows-actions.c
+windows-tabs-position-top,_Top,,no-default,,windows-actions.c
+windows-use-single-window-mode,Single-Window _Mode,,no-default,,windows-actions.c

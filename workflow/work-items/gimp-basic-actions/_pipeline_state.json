@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "profile_id": "coding-opencode",
+  "work_item": "gimp-basic-actions",
+  "profile_path": "/home/ubuntu/dev/Ulanzi_Plugins/gimp/docs/AI_coding_profiles/Coding_OpenCode_Profile.md",
+  "goal": {
+    "summary": "기본 GIMP 액션을 Studio 목록에서 찾아 D200H 버튼에 배치하고 원격 GIMP에서 쓰도록 한다",
+    "source_references": ["01_conception.md", "product:docs/project/roadmap.md"]
+  },
+  "current": {"phase": "06", "work_unit": "WU-01", "responsibility": "전체 33개 실기기 정상 사용자 보고 수신; 비교 방법과 Windows ZIP 식별은 미기재", "actor": "lead-engineer"},
+  "references": {
+    "conception": "01_conception.md",
+    "conception_approval": "2026-11-29 사용자: 승인할게 진행해 (제시된 기능 범위)",
+    "plan": "02_plan.md (후보 v2)",
+    "plan_approval": "2026-11-29 사용자: 승인할게 진행해 (독립 검토 통과한 Plan v2 및 명시된 ZIP 전달 범위에 대한 질문에 응답)",
+    "plan_review": "02_plan_review_attempt-002.md (READY_FOR_USER_DECISION; Plan v2)",
+    "route_decision": "2026-11-29 사용자: 정식 개발 경로 및 본인의 Windows 설치·실기기 검증 제안에 승인할게 진행해",
+    "beta_selection": "RUN — Main은 신규 설치 ZIP을 /home/ubuntu/다운로드/에 전달; Windows 설치와 테스트 이미지 실기기 확인은 사용자 수행. 공개 배포나 푸시 없음.",
+    "integration_report": "05_integration.md (C1/C2 통합 수용; 05_validator_observation.md)",
+    "beta_report": null,
+    "feedback_basis": ["product:docs/project/roadmap.md#확인됨-원격-gimp-단축키-전달"],
+    "handoff": []
+  },
+  "work_units": [{"id": "WU-01", "outcome": "설치 가능한 33개 기본 GIMP 액션 카탈로그와 재현 ZIP", "progress": "직접 구현 v2 독립 WU_TECHNICAL_PASS; 05/06 별도", "references": ["02_plan.md", "03_step_WU-01.md", "03_validation_contract_WU-001_v2.md", "03_step_audit_WU-001_attempt-002.md", "04_impl_audit_WU-001_attempt-002.md", "04_implementation_WU-001_v2.md"]}],
+  "remaining_obligations": [
+    {"owner": "user", "remaining_work": "키보드 대조 여부 및 Windows ZIP 해시 확인", "source_reference": "06_user_feedback.md"},
+    {"owner": "lead-engineer", "remaining_work": "C3 자료 보존·Validator 관찰·Main Phase 06 판정, Phase 07 인계", "source_reference": "02_plan.md"}
+  ],
+  "open_issues": [
+    {"summary": "사용자가 전체 33개 실기기 정상으로 범위를 확인했다. 키보드 대조와 Windows ZIP 해시는 미기재다.", "source_reference": "06_user_feedback.md"},
+    {"summary": "GIMP 3.2.2 소스 조회 사본은 host:.work/gimp-basic-actions/lead-engineer/reference; Main이 매핑 근거를 보존한 후 정리", "source_reference": "01_conception.md"}
+  ],
+  "delegations": [],
+  "decision_history": [{"actor": "user", "outcome": "정식 Work 경로 선택", "source_reference": "01_conception.md"}, {"actor": "inspector", "outcome": "Plan v1 REVISION_REQUIRED 반환; 공식 발행 없음", "source_reference": "02_v1_review_return.md"}, {"actor": "inspector", "outcome": "Plan v2 READY_FOR_USER_DECISION", "source_reference": "02_plan_review_attempt-002.md"}, {"actor":"user","outcome":"Plan v2와 전달 범위 승인","source_reference":"02_plan.md v2 / 2026-11-29 승인 응답"}],
+  "next_action": {"action": "키보드 대조와 Windows ZIP 확인 자료를 받으면 Validator 관찰 요청", "reason": "전체 범위 정상은 사용자 보고로 기록했으며 비교 방식과 복사본 해시는 추정하지 않는다"},
+  "checkpoint": "베타 사용자 긍정 보고 보존. Main 후보와 SDK는 후속 조치까지 보존. 후속 테스트 ZIP은 제품 ID 고정·통합본으로 제공하기로 로드맵에 기록.",
+  "last_updated": "2026-11-30"
+}

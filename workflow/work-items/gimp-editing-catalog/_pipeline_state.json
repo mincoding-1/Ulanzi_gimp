@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "profile_id": "coding-opencode",
+  "work_item": "gimp-editing-catalog",
+  "profile_path": "/home/ubuntu/dev/Ulanzi_Plugins/gimp/docs/AI_coding_profiles/Coding_OpenCode_Profile.md",
+  "goal": {"summary":"기존 38개에 8개를 추가해 사용자가 Studio에서 직접 찾아 배치할 46개 통합 카탈로그 제공","source_references":["01_conception.md","product:docs/project/roadmap.md"]},
+  "current":{"phase":"06","work_unit":"WU-01","responsibility":"실기기 슬롯 보존·버튼 동작 사용자 보고 수신, C3 세부 자료 미확인","actor":"lead-engineer"},
+  "references":{"conception":"01_conception.md","conception_approval":"2026-11-30 사용자: ‘테두리전환까지 같이 넣고 구현해’ 및 카탈로그 운영 방향","plan":"02_plan.md v1","plan_approval":"사용자 ‘승인할게 진행해’: 독립 검토 통과한 Plan v1 및 ZIP 전달 범위 요청에 대한 응답","plan_review":"02_plan_review.md READY_FOR_USER_DECISION","route_decision":"기존 정식 통합판 경로에 이어 구현 요청 후 사용자가 확인 메시지에 ‘좋아 승인할게 진행해’라고 응답; 동일 경로로 준비.","beta_selection":"RUN: 검증된 새 ZIP 하나와 SHA-256을 서버 /home/ubuntu/다운로드/에 전달, Windows 수동 교체·D200H 검증은 사용자. 공개 게시·푸시 없음.","integration_report":"05_integration.md 및 05_validator_observation.md","beta_report":null,"feedback_basis":["product:workflow/work-items/gimp-workflow-actions/06_user_feedback.md"],"handoff":[]},
+  "work_units":[{"id":"WU-01","outcome":"기존 38개 유지 및 신규 8개를 포함한 교체용 단일 ZIP","progress":"C3 안내 보완 v2 WU_TECHNICAL_PASS; Phase 05/06 별도","references":["03_step_audit_WU-001_attempt-002.md","03_validation_contract_WU-001_v2.md","04_impl_audit_WU-001_attempt-002.md","04_implementation_WU-001_v2.md"]}],
+  "remaining_obligations":[{"owner":"user","remaining_work":"전달 ZIP 확인, Windows 교체 및 기존 슬롯·버튼과 신규 8개 관찰","source_reference":"06_delivery.md"},{"owner":"lead-engineer","remaining_work":"Phase 06 사용자 관찰 보존, Validator 관찰과 Main 결정 및 07 인계","source_reference":"02_plan.md"}],
+  "open_issues":[{"summary":"사용자 긍정 보고는 보존했으나 정확한 설치본과 항목별 입력 결과는 미기재","source_reference":"06_user_feedback.md"}],
+  "delegations":[],
+  "decision_history":[{"actor":"inspector","outcome":"Plan v1 READY_FOR_USER_DECISION","source_reference":"02_plan_review.md"},{"actor":"user","outcome":"Plan v1 및 한정된 Beta RUN 승인","source_reference":"02_plan.md / 사용자 승인 응답"},{"actor":"inspector","outcome":"v1 STEP_DESIGN_NON_ACCEPTANCE: C3 위양성","source_reference":"03_step_audit_WU-001.md"}],
+  "next_action":{"action":"정확한 실기기 확인 자료가 도착하면 C3 Validator 관찰을 요청","reason":"슬롯 보존·버튼 동작 사용자 보고를 증거로 보존하되 미기재 세부 결과를 추정하지 않는다"},
+  "checkpoint":"06_user_feedback.md에 사용자 보고 보존. 고정 ZIP·스냅샷·SDK는 후속 관찰까지 보존. 다음 기능은 제안만 한다.",
+  "last_updated":"2026-11-30"
+}

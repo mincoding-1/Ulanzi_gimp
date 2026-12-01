@@ -1,0 +1,24 @@
+# Phase 04 — WU-01(발행 WU-001) 독립 구현 감사
+
+- Mode: `wu_candidate_audit`. 최초 구현 감사. 범위: 119개 단일 교체 ZIP의 U1/U2 개발 검증과 U3용 사용자 안내·시험 절차의 적합성. Phase 05/06 수용·전달, Windows 설치·키 해석·D200H/mstsc/GIMP 결과는 이 결정의 범위가 아니며 관찰하지 않았다.
+- 대상: `04_implementation_WU-001.md` (SHA-256 `81b21d197c96508a54c9af3c951ae1d218054d30d68330eb14175ced2cf49e26`); 호스트 `.work/gimp-advanced-catalog/lead-engineer/implementation-v1/`의 `Ulanzi_gimp-0.6.0-beta1.zip` (`651633cea485447ff6f0d442fad05a1eb398b7381851b08fecafbfdbff1c8703`), `source/`, `source.sha256` (`05e0bc42292b241795e0c4db2696ccca11fb65093a534eed704adc479b02c07d`). 제품에는 HEAD가 없으므로 동결 목록 및 실제 파일로 대상을 식별했다. 동결 목록의 130개 파일을 스냅샷 및 제품과 대조했다. 아래 사용자 안내는 이 목록에 포함된 `docs/advanced-catalog-test.md` (`e3e536f79d78f5446647fa1d686dc66bdb2bfc44f8ec2587661f92f8d671fb02`)이다.
+- 기준: `_pipeline_state.json`이 기록한 사용자 승인 `02_plan_v2.md` (`6188812f6ebb4d93941d7ec269e4c528b24eed7fe206579feaa17cba18b25439`), `02_plan_review_attempt-002.md` (`977b2db48b255d91b4f5550d5e11480f23f9f26e734fbe1390001000eb571838`), `03_step_WU-001.md` (`7ae4e5bb5bc1e54c3961a99775527f5d4730bc2a3d0e415d9d6a7f08e6b79131`), `03_validation_contract.md` (`3cb1b6fa79d9323e606802bda88b86d0a3e018cf24682a6382f21a424267c292`) 및 `03_step_audit_WU-001.md` (`2d4001f8cc8050daf3801f71e71448c266bb98f9378c282adc982f798cc2fa81`, `STEP_DESIGN_PASS`). 제품 AGENTS/Architecture 및 활성 Profile·Manual60 적용.
+
+## 관찰
+
+- **U1 — 재현·보존.** 제품 cwd에서 `/usr/bin/python3`로 동결 빌더와 고정 common-html Git 객체 `79de0b0b087546e684afd23f97223f7a7bc392da`로 별도 ZIP을 재생성했다. 전체 ZIP SHA-256이 같고, `check-zip.py`에서 동일 제품 루트 아래 안전한 131개 경로와 내용이 일치했다. 0.5.0 기준 ZIP SHA-256 `84d5109af2ce0686854945362c46a261f4e740e8f0445eb1603ad3cda8506272`를 확인하고 `check-update.py`로 제품 UUID·매니페스트 속성(버전 제외), 앞 96개 액션 객체/카탈로그 행, 기존 PNG·HTML·JS·SDK 보존 및 PNG 23개만 추가된 것을 확인했다. 생성 `actions.js`의 기존 96개 런타임 매핑도 기준본과 직접 비교해 동일했다. 신규 23개 이름·분류·키·개별 `Icon`/`States.Image` 경로를 Step과 대조하고 포함 SDK 스크립트 및 라이선스가 고정 Git 객체와 바이트 일치하는지 확인했다.
+- **DS-01 — 시각 관찰.** ZIP에서 추출한 144×144 원본 PNG 23개를 Step 순서로 모아 직접 열고 각 키를 대조했다. 백틱과 방향 초기화 `Shift+1`을 포함하며, 고정 확대율 6.25%/12.5%/800%/1600%는 각각 `Shift+5`/`Shift+4`/`4`/`5`와 함께 읽힌다. `zip-icons.png`는 최종 ZIP에서 만든 이미지이며 Studio나 버튼 화면의 표시 관찰은 아니다.
+- **U2 및 경고 — 전송·무전송.** `plugin/app.js`의 등록 `run` 및 OPEN 가드를 읽고, 실제 최종 ZIP 추출본의 HTML이 지정한 SDK·생성 매핑·앱을 동결 `test-plugin.mjs` 및 `/home/ubuntu/.local/bin/node`의 VM/모의 WebSocket으로 실행했다. 독립 기대값 119종과 동일 액션의 서로 다른 두 슬롯에서 실행당 단일 핫키 호출·프레임, 미등록/외부 UUID와 `add`·`keydown/up`·`setactive` 무전송, 연결 전·종료 후 핫키 호출/전송 시도/예외 없음, 복구 시 과거 요청 없음과 새 요청 1회를 확인했다. 버전 0.6.0, D200H/Keypad 및 멀티액션 비활성도 확인했다. 기존 Delete 경고는 유지됐으며 신규 `Ctrl+F`(마지막 설정으로 즉시 적용), `Ctrl+Shift+L`(선택 픽셀을 즉시 잘라 띄움), `Ctrl+H`(연결 대상에 즉시 합침)의 한국어 경고가 매니페스트와 시험 전 안내에 있다. Studio 도움말의 실제 잘림/가독성과 네이티브 키 해석은 이 관찰이 입증하지 않는다.
+- **U3 준비 — 교체와 시험.** 안내 7–18행은 폐기 자료, 첫 입력 전 편집 경고·링크/원격 파일 효과, Windows 해시 및 위치 식별, Studio 완전 종료, 백업·빈 설치 위치, 병합/덮어쓰기 금지, 재배치 전 슬롯 비교와 별도 브러시→이동 양성 확인, 불명/예상 밖 결과의 추가 실행·재배치·신규 시험 중단, 식별된 폴더만 복원 및 문서 편집 복구와의 구분을 제공한다. 22–43행은 키보드와 Deck을 동등 초기 상태에서 분리한다. 없는 도구 상자 생성/가려진 창의 실제 전면 이동과 나머지 패널 표시·선택을 구분한다. 줌과 방향, 설정 창 취소 후 확정 변경 없음, 비기본 마지막 필터 이력 재설정과 기본값 대조, 링크 전용 창·동일 문서·원본 경로, 다른 활성 패스에 따른 선택, 별도 일반 레이어/마스크의 올바른 좌표에 남는 고정 표식을 요구한다. 단순 가시성·창 열림·플로팅 소멸을 성공으로 세지 않는다. 병합의 확인 전 무편집/확정 후 숨김 레이어 보존은 구별하지만, 그 시험 절차에 아래 범위 위반이 있다.
+
+## P1 — 병합 시험이 변경 금지된 GIMP 기본 옵션을 바꾸도록 지시한다
+
+`docs/advanced-catalog-test.md:35`는 ‘보이지 않는 레이어 버리기’를 **끈 뒤** 확정하라고 지시한다. 이미 켜져 있다면 그대로 따르면 단순히 폐기 이미지에만 편집을 적용하는 것이 아니다. GIMP 3.2.2 원본 `app/actions/image-commands.c:948–959`는 `GimpDialogConfig`의 값을 읽어 대화상자를 초기화하고, `:1540–1562`는 사용자 확정 시 `layer-merge-discard-invisible` 등 대화상자 값을 같은 구성 객체에 먼저 써서 이후 병합의 기본값을 바꾼다. 승인 Plan의 설정·프로필 변경 제외, U3 계약의 ‘끔 확인 후’ 및 설계 감사의 ‘이미 꺼진 조건을 사용’과 충돌한다. 폐기 문서에만 적용하거나 문서를 Undo한다는 설명으로는 이 변경을 방지할 수 없다.
+
+**닫힘 기준 (`IMPLEMENTATION_WITHIN_ACCEPTED_DESIGN`):** 버전별 안내에서 옵션 변경 없이 이미 꺼져 있음을 확인한 경우에만 사용자 확정으로 진행하도록 한다. 켜져 있거나 확인 불가이면 바꾸거나 확정하지 말고 취소/미확인으로 기록한다. 옵션 창만 열리고 확정 전 편집이 없다는 관찰, 별도의 사용자 확정 후 가시 둘만 합치고 숨김 레이어를 보존한다는 판별은 그대로 유지한다. 정정된 동결 안내와 후보의 변경 범위, 위 분기와 판별 기준을 대조하면 이 차단 사항의 닫힘을 평가할 수 있다. 닫힘 확인에 실기기 조작을 요구하지 않는다.
+
+**Disposition: `WU_TECHNICAL_NON_ACCEPTANCE`**
+
+다음 책임은 Main(lead-engineer)이다. 활성 Profile 및 Manual60에 따라 승인 설계 범위에서 버전 안내를 정정하고, 정정된 대상과 기존 ZIP 증거의 적용 범위를 식별해 신선한 Phase 04 감사에 반환한다. U1/U2 현지 관찰의 성공이 이 U3 안내 결함을 해소하거나 실기기/전달을 승인하지 않는다.
+
+**증거·자원:** 호스트 `.work/gimp-advanced-catalog/inspector/impl-v1/`에 `audit-observations.log`, `file-comparison.log`, `icons.log`, `zip-icons.png`, `merge-option-source.log`를 남겼다. 첫 보조 비교의 `grave` 이름과 U+0060 문자 간 표기 불일치는 원 로그에 보존했고, 승인 Step의 문자 의미로 정규화한 후속 `icons.log` 및 실제 이미지가 대응 키를 확인한다. 중복 재생성 ZIP·추출본·임시 폴더는 증거 보존 후 정리했고 잔류 프로세스는 없다. Inspector 실행 증거는 Main에 인계하며, 필요한 자료를 보존하고 후속 검토 의존이 끝난 뒤 정리한다. Main의 동결 후보·원본 로그, 0.5.0 기준 ZIP, 고정 SDK 및 `.work/gimp-shortcut-inventory/lead-engineer/v1/gimp-3.2.2.tar.xz`는 수정하지 않았다. Main이 후속 재현·관찰과 증거 보존을 끝낼 때까지 유지한다.

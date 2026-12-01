@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "profile_id": "coding-opencode",
+  "profile_path": "/home/ubuntu/dev/Ulanzi_Plugins/gimp/docs/AI_coding_profiles/Coding_OpenCode_Profile.md",
+  "work_item": "gimp-compositing-actions",
+  "goal": {"summary": "0.3.0의 46개를 유지하며 편집·합성 등 기본 액션 24개를 추가한 70개 통합판", "source_references": ["01_conception_v2.md", "product:docs/project/roadmap.md"]},
+  "current": {"phase": "06", "work_unit": "WU-01", "responsibility": "실기기 정상 사용자 보고 수신; U3 항목별 기록은 미확인", "actor": "lead-engineer"},
+  "references": {
+    "conception": "01_conception_v2.md", "conception_approval": "70개 통합판 확정 요청에 사용자 ‘승인할게 진행해’",
+    "plan": "02_plan_v5.md", "plan_approval": "사용자 ‘승인할게 진행해’: 독립 검토된 70개 Plan v5 및 테스트용 ZIP 전달 범위 승인 질문에 응답", "plan_review": "02_plan_review_attempt-005.md READY_FOR_USER_DECISION",
+    "route_decision": "같은 정식 통합판 경로로 사용자가 후속 진행 승인; 세부 Plan 및 Beta 결정 별도",
+    "beta_selection": "RUN: 검증된 신규 ZIP 한 개 및 SHA-256을 /home/ubuntu/다운로드/에 전달. 기존 폴더 수동 백업·교체·실기기 확인은 사용자. 공개 게시·푸시·자동 설치 없음.", "integration_report": "05_integration.md 및 05_validator_observation.md", "beta_report": null,
+    "feedback_basis": ["product:workflow/work-items/gimp-editing-catalog/06_user_feedback.md"], "handoff": []
+  },
+  "work_units": [{"id":"WU-01","outcome":"기존 46개 보존 및 24개를 추가한 단일 통합 ZIP","progress":"후보 v2 WU_TECHNICAL_PASS; Phase 05/06 미결","references":["02_plan_v5.md","03_step_audit_WU-001_attempt-002.md","03_validation_contract_WU-001_v2.md","04_impl_audit_WU-001_attempt-002.md","04_implementation_WU-001_v2.md"]}],
+  "remaining_obligations": [{"owner":"user","remaining_work":"Windows 해시, 교체 후 슬롯/기존 버튼과 U3 신규 24개 및 경고 관찰","source_reference":"06_delivery.md"},{"owner": "lead-engineer", "remaining_work": "06 사용자 자료 보존 및 Validator 관찰·결정, 07 인계","source_reference":"02_plan_v5.md"}],
+  "open_issues": [{"summary": "Studio의 Ctrl+Alt 및 문장부호 입력 해석과 RDP 실기기 효과 미확인", "source_reference": "02_plan_v3.md"}],
+  "delegations": [],
+  "decision_history": [{"actor":"inspector","outcome":"Plan v1 REVISION_REQUIRED","source_reference":"02_plan_review.md"},{"actor":"inspector","outcome":"Plan v2 REVISION_REQUIRED: 이력 충돌만 남음","source_reference":"02_plan_review_attempt-002.md"},{"actor":"inspector","outcome":"Plan v3 READY_FOR_USER_DECISION","source_reference":"02_plan_review_attempt-003.md"},{"actor":"user","outcome":"선행 51개 Plan v3 및 당시 제한된 Beta RUN 승인; 별도 51개 제작·전달은 이후 범위 확대 요청에 따라 미실행","source_reference":"02_plan_v3.md / 사용자 승인 응답"},{"actor":"inspector","outcome":"선행 5개 Step STEP_DESIGN_NON_ACCEPTANCE; 두 P1은 확대판 검증에 반영할 입력","source_reference":"03_step_audit_WU-001.md"},{"actor":"user","outcome":"신규 24개, 총 70개 범위 승인","source_reference":"01_conception_v2.md / 사용자 승인 응답"}],
+  "next_action": {"action": "U3 지정 자료를 받으면 보고를 정확한 ZIP과 연결해 Validator 관찰 요청", "reason": "긍정적 사용자 보고는 보존하되 명시되지 않은 세부 결과를 추정하지 않는다"},
+  "checkpoint": "06_user_feedback.md에 실기기 정상 보고 보존. 다음 기능은 제안만. 후보·기준·소스·SDK 후속 확인까지 유지.",
+  "last_updated": "2026-11-30"
+}
